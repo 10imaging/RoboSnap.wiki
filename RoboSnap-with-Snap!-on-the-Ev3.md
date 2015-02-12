@@ -40,15 +40,15 @@ Robovision_Snap_Ev3_Start.sh
 ### 3.  On your host computer bring up Snap! in your browser
 Go to http://snap.berkeley.edu/ and select the "Run Snap! now!" button
 
-![Run Now](https://github.com/10imaging/RoboSnap/blob/master/Images/runnow.png)
+![Run Now](https://github.com/10imaging/wiki_images/blob/master/runnow.png)
 
 You will now see the Snap! application in your browser window.  Select the icon that looks like a piece of paper on the top left side.
 
-![Snap!](https://github.com/10imaging/RoboSnap/blob/master/Images/Snap!shot.png)
+![Snap!](https://github.com/10imaging/wiki_images/blob/master/Snap!shot.png)
 
 Select Import from the File menu and browse to the location of RoboSnapBlocks.xml
 
-![Import!](https://github.com/10imaging/RoboSnap/blob/master/Images/SnapImport.png)
+![Import!](https://github.com/10imaging/wiki_images/blob/master/SnapImport.png)
 
 This will import the blocks needed to control the camera as well as the robot.
 
