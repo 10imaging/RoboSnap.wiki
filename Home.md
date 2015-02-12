@@ -15,7 +15,7 @@ RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en
 #### Ev3
 [LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/ev3/31313-mindstorms-ev3/) is the most advanced version of the LEGO® MINDSTORMS® set.  It is a complete robotics system including the programmable brick, sensors, motors and LEGO® bricks.
 
-![Ev3](https://github.com/10imaging/RoboSnap/Images/Ev3.jpeg)
+![Ev3](https://github.com/10imaging/RoboSnap.wiki/Images/Ev3.jpeg)
 
 The Ev3 can use the web version of Snap!
 ##### [Using RoboSnap with Snap! on the Ev3](https://github.com/10imaging/RoboSnap/wiki/RoboSnap-with-Snap!-on-the-Ev3)
