@@ -15,7 +15,7 @@ RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en
 #### Ev3
 [LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/ev3/31313-mindstorms-ev3/) is the most advanced version of the LEGO® MINDSTORMS® set.  It is a complete robotics system including the programmable brick, sensors, motors and LEGO® bricks.
 
-![Ev3](https://github.com/10imaging/RoboSnap/blob/master/Images/Ev3.jpeg)
+![Ev3](https://github.com/10imaging/wiki_images/blob/master/Ev3.jpeg)
 
 
 
@@ -24,7 +24,7 @@ The Ev3 can use the web version of Snap!
 #### BrickPi 
 The [BrickPi](http://www.dexterindustries.com/BrickPi/) developed by Dexter Industries is a slide-on board that turns your [Raspberry Pi](http://www.raspberrypi.org/) into a robot.  The BrickPi helps you connect LEGO® MINDSTORMS® sensors, motors, and parts to easily turn your credit card size computer into a powerful robot.
 
-![BrickPi](https://github.com/10imaging/RoboSnap/blob/master/Images/300x300xSimpleBot_small-300x300.jpg)
+![BrickPi](https://github.com/10imaging/wiki_images/blob/master/300x300xSimpleBot_small-300x300.jpg)
 
 The BrickPi can use either the downloaded version of Scratch running on the Raspberry Pi or the web version of Snap!
 ##### [Using RoboSnap with Scratch on the BrickPi](https://github.com/10imaging/RoboSnap/wiki/RoboSnap-with-Scratch-on-the-BrickPi)
