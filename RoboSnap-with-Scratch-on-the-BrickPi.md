@@ -13,6 +13,6 @@ Next click on the "Scratch" icon from the desktop to bring up the Scratch enviro
 ### 2.  Open an Example Project
 In Scratch, go to File, Open . . . and select the examples from the directory “Desktop/RoboSnap_Scratch/Examples”   After opening one of the examples, you should see a dialog box open in Scratch that says “Remote sensor connections enabled.”
 
-[Scratch Camera blocks](https://github.com/victorv/robovision/wiki/Scratch-Camera-Blocks)
+[Scratch Camera blocks](https://github.com/10imaging/RoboSnap/wiki/Scratch-Camera-Blocks)
 
-[Scratch Robot blocks](https://github.com/victorv/robovision/wiki/Scratch-Robot-Blocks)
+[Scratch Robot blocks](https://github.com/10imaging/RoboSnap/wiki/Scratch-Robot-Blocks)
