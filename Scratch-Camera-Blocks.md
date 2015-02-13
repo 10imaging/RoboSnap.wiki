@@ -14,6 +14,8 @@ The "get block" is used to get the block coordinates of the detected object.  Th
 
 ![scratch getblock](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_getblock.png) Get the largest block of any of the signatures
 
+![scratch getblock2](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_getblock2.png) Get the largest block for signature 2 only
+
 ![X sensor value](https://github.com/10imaging/wiki_images/blob/master/scratch_x_sensor_value.png)
 ![Y sensor value](https://github.com/10imaging/wiki_images/blob/master/scratch_y_sensor_value.png)
 X,Y is the center of the detected block 
