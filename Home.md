@@ -28,6 +28,6 @@ The [BrickPi](http://www.dexterindustries.com/BrickPi/) developed by Dexter Indu
 
 The BrickPi can use either the downloaded version of Scratch running on the Raspberry Pi or the web version of Snap!
 ##### [Using RoboSnap with Scratch on the BrickPi](https://github.com/10imaging/RoboSnap/wiki/RoboSnap-with-Scratch-on-the-BrickPi)
-##### [Using RoboSnap with Snap! on the BrickPi](https://github.com/10imaging/RoboSnap/wiki/RoboVision-with-Snap!-on-the-BrickPi)
+##### [Using RoboSnap with Snap! on the BrickPi](https://github.com/10imaging/RoboSnap/wiki/RoboSnap-with-Snap!-on-the-BrickPi)
 
 
