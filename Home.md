@@ -10,10 +10,10 @@ RoboSnap can:
 Select the robotics platform you are working with and the programming environment.  Both Scratch and Snap! are supported programming environments.  If you aren't familiar with Snap! it is based on Scratch, but allows users to create their own blocks.  If you are familiar with Scratch, Snap! will look almost identical.  For more information on Snap! see the [Snap! reference manual](http://snap.berkeley.edu/SnapManual.pdf)
 
 ### Supported robotic platforms
-RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/ev3/31313-mindstorms-ev3/) and the [Raspberry Pi](http://www.raspberrypi.org/) using DexterIndustries [BrickPi](http://www.dexterindustries.com/BrickPi/) platform.  Sample code is available for these platforms, although any USB based robotics platform can be used.  For support with any platform, please create an issue [here](https://github.com/10imaging/RoboSnap/issues).
+RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/31313-mindstorms-ev3) and the [Raspberry Pi](http://www.raspberrypi.org/) using DexterIndustries [BrickPi](http://www.dexterindustries.com/BrickPi/) platform.  Sample code is available for these platforms, although any USB based robotics platform can be used.  For support with any platform, please create an issue [here](https://github.com/10imaging/RoboSnap/issues).
 
 #### Ev3
-[LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/ev3/31313-mindstorms-ev3/) is the most advanced version of the LEGO® MINDSTORMS® set.  It is a complete robotics system including the programmable brick, sensors, motors and LEGO® bricks.
+[LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/31313-mindstorms-ev3) is the most advanced version of the LEGO® MINDSTORMS® set.  It is a complete robotics system including the programmable brick, sensors, motors and LEGO® bricks.
 
 ![Ev3](https://github.com/10imaging/wiki_images/blob/master/Ev3.jpeg)
 
