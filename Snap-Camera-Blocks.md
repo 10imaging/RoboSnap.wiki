@@ -1,13 +1,27 @@
 #### Sensing Blocks
 
-The "camera block" reporter is used to get the block coordinates of the detected object.  The return value is in the form PIXY/X/#/Y/#/W/#/H#/SIG@  where # is a floating point value and @ is an integer.  X,Y is the center of the detected block and W is the width and H is the height of the block.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  SIG is the signature number of the block returned.  
+The "camera block" reporter is used to get the block coordinates of the detected object.  The return value is in the form BLOCK/BX/#/BY/#/BW/#/BH#/SIG/@  where # is a floating point value and @ is an integer.  BX,BY is the center of the detected block and BW is the width and BH is the height of the block.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  SIG is the signature number of the block returned.  
 There is one optional argument which is the signature to match.  If provided then only blocks matching that signature will be returned.  If no value is provided then the largest block of any signature will be returned.  In the example below only the largest block of signature 1 will be returned.
 
 ![camera block](https://github.com/10imaging/wiki_images/blob/master/snap_camera_block.png)
 
-The "get camera block" is similar except it is a command block that takes the results of the camera block and puts them into block_x, block_y, block_w, block_h and block_sig variables. (Note that you must create these variables in your snap project if you want to use this block).  In this example only blocks of signature 2 will be returned.
+The "get camera block" is similar except it is a command block that takes the results of the camera block and puts them into b_x, b_y, b_w, b_h and b_sig up variables.   In this example only blocks of signature 2 will be returned.
 
 ![camera get block](https://github.com/10imaging/wiki_images/blob/master/snap_camera_get_block.png)
+
+The "camera shape" reporter is used to get the largest shape found.  The return value is in the form SHAPE/SX/#/SY/#/SW/#/SH#/NAME/$  where # is a floating point value and $ is the name of the shape (CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UNKNOWN).  SX,SY is the center of the shape and SW is the width and SH is the height of the bounding rectangle around the shape.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  
+There is one optional argument which is the shape type to match.  If provided then only a shape matching that type will be returned.  If no value or "ANY" is provided then the largest shape of any type will be returned. 
+
+![camera shape reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_shape.png)
+![camera shape reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_shape_any.png)
+In these examples, the largest shape of any type will be returned.
+
+The "get camera shape" is similar except it is a command block that takes the results of the camera shape reporter and puts them into s_x, s_y, s_w, s_h and s_name up variables.   In this example the largest circle will be returned.
+
+![camera get circle](https://github.com/10imaging/wiki_images/blob/master/snap_camera_get_shape_circle.png)
+
+Valid shape input names are: ANY,CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON
+and output names are CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UNKNOWN
 
 #### Looks blocks (picture taking)
 'set image directory' is used to set the directory on the robot to store any captured images.  This is an optional command.  If not set, the default directory is the top level directory "/".  In the example below the directory is set to "/images".
