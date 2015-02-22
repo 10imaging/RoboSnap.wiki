@@ -2,21 +2,36 @@ The RoboSnap blocks provide a common interface for the LEGO® based platforms (E
 
 ####Motion Blocks
 
-The "run motor" block allows you to move one or more motors (MA, MB, MC, MD) given a speed and a method.  The speed ranges between -100 and 100, where negative numbers move the motor in the reverse direction.  There are 4 methods for running the motor.  "forever" turns the motor on until it is stopped with the ![Stop Motor](https://github.com/10imaging/wiki_images/blob/master/snap_stop_motor.png) or other "run motor" command.  "time" allows you to run the motor for a designated amount of time which is specified in seconds.  The third method, "rotations" allows you to rotate the motor for a specified number of rotations.  For example, 1 will rotate the motor 1 complete rotation and 0.5 will rotate the motor halfway around.  "position" will allow you to move the motor to a specific position.  Position is based on pulses (similar to degrees since there are 360 pulses in 1 rotation).  This is useful if you want to move to a known location.  The ![Motor Position](https://github.com/10imaging/wiki_images/blob/master/snap_motor_position.png)  reporter and ![Reset Motor Position](https://github.com/10imaging/wiki_images/blob/master/snap_reset_motor_position.png) block are useful when using this method.  
+There are 2 types of "run motor" blocks.  
 
 ![Run Forever](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_forever.png)
-Runs motor MA in forward direction at speed 50 "forever"
+ and ![Run Limited](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_limited.png)
+
+The "run motor forever" will allow you to run one or more motors "forever" until they are stopped with the ![Stop Motor](https://github.com/10imaging/wiki_images/blob/master/snap_stop_motor.png).
+The "run motor limited" block will run one or more motors until a specified condition is met: time, rotations or position.
+
+The "run motor forever" block allows you to move one or more motors (MA, MB, MC, MD) given a set of speeds.  The speed values range between -100 and 100, where negative numbers move the motor in the reverse direction.  If you specify less speeds than the number of motors, then the last speed will be used for the remaining motors.
+
+![Run Forever](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_forever_ma_mc.png)  In this example both MA and MC will run at a speed of 50.
+
+![Run Forever](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_forever_ma_mc_3.png)  
+![Run Forever](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_forever_ma_mc_2.png)  
+
+In these examples MA will run at 50 and MC will run in the reverse direction at a speed of 20.
+ 
+As mentioned the "run motor limited" has 3 different methods (time, rotations, position) for running one or more motors (MA, MB, MC, MD).  "time" allows you to run the motors for a designated amount of time which is specified in seconds.  The second method, "rotations" allows you to rotate the motor for a specified number of rotations.  For example, 1 will rotate the motor 1 complete rotation and 0.5 will rotate the motor halfway around.  "position" will allow you to move the motor to a specific position.  Position is based on pulses (similar to degrees since there are 360 pulses in 1 rotation).  This is useful if you want to move to a known location.  The ![Motor Position](https://github.com/10imaging/wiki_images/blob/master/snap_motor_position.png)  reporter and ![Reset Motor Position](https://github.com/10imaging/wiki_images/blob/master/snap_reset_motor_position.png) block are useful when using this method.  As with the "run motor forever" block, the speed value ranges between -100 and 100, where negative numbers move the motor in the reverse direction.  There is an additional parameter called "wait", which will wait until the condition is met before moving on to the next block.  If "wait" is not used then the following block will start before the current block is completed. 
 
 ![Run Time](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_time.png)
 Runs motors MA and MB in reverse direction at speed 30 for 1.5 seconds
 
 ![Run Rotations](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_rotations.png)
-Runs motor MC in reverse direction at speed 50 for 1/2 rotation
+
+Runs motor MC in reverse direction at speed 50 for 1 rotation and before it is complete, will run motor MD in the forward direction at a speed of 20 for 1/2 rotation.
 
 ![Run Position](https://github.com/10imaging/wiki_images/blob/master/snap_run_motor_position.png)
-Runs motor MD at speed 20 to position 50.
+Runs motor MC at speed 20 to position 50.
 
-The following command is used to stop a motor that is running "forever"
+The "stop motor" block is used to stop a motor that is running "forever"
 
 ![Stop Motor](https://github.com/10imaging/wiki_images/blob/master/snap_stop_motor.png)  This case stops both motors MA and MD.
 
@@ -26,6 +41,7 @@ The following commands are used with the "run motor position" command.
 
 ![Reset Motor Position](https://github.com/10imaging/wiki_images/blob/master/snap_reset_motor_position.png)  This block will reset the value of the current motor position to 0.  
 
+![Position](https://github.com/10imaging/wiki_images/blob/master/snap_position_example.png) 
 ####Sensing Blocks
 
 To use the sensor ports on Lego based systems.  First you need to set which sensor is connected to which port (S1, S2, S3, S4) using the "Set Sensor Block"
