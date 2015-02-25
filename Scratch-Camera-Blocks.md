@@ -1,14 +1,22 @@
-'IMAGEDIR' is used to set the directory on the robot to store any captured images.  This is an optional command.  If not set, the default directory is the top level directory "/"
+'IMAGEDIR' is used to set the directory on the robot to store any captured images.  This is an optional command.  If not set, the default directory is the top level directory "/".  In the example below the directory is set to "/images".
 
 ![scratch broadcast imagedir](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_imagedir.png)
 
-'SNAP' is used to take a 300x200 snapshot which is saved to imagedir.  The filenames will be called img_*.tiff.  Where * is a unique number starting with 0.
+'FILE_PREFIX' s used to set the prefix of the captured images. This is an optional command. If not set, the default prefix is "img". In the example below the filename is test_*.tiff. * is a unique number starting with 0.
+
+![scratch broadcast file_prefix](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_file_prefix.png)
+
+'SNAP' is used to take a 300x200 snapshot which is which is saved to the image directory specified (or the default of "/"). The filenames will be called img_*.tiff (or "img" will be replaced by the value set by "FILE_PREFIX") * is a unique number starting with 0.
 
 ![scratch broadcast snap](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_snap.png)
 
-'SNAPBLOCK' is used to take a 300x200 snapshot that includes a box around the objects detected.  Snapblock has 2 optional arguments.  The first is the name of the prefix of the file.  In the example below the filename is "test_*.tiff".  Where * is a unique number starting with 0.  The default filename is img_*.tiff.  The file is placed in imagedir as described above.  The second optional argument is the number of blocks to display.  The default is 1.
+'SNAPBLOCK' is used to take a 300x200 snapshot that includes a box around the N colored objects detected.  The largest object will use a blue box and the smaller boxes will be white. This command has 1 optional argument N. N is the number of boxes to display. The default is 1.  As with "take a picture", the images are saved to the image directory specified (or the default of "/") . The filenames will be called img_*.tiff (or "img" will be replaced by the value set my "set image filename"). * is a unique number starting with 0.
 
 ![scratch broadcast snapblock](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_snapblock.png)
+
+'SNAPSHAPE' is used to take a 300x200 snapshot that includes a box around the N shapes detected.  The largest shape will use a blue box and the smaller boxes will be white. This command has 1 optional argument N. N is the number of boxes to display. The default is 1.  As with "take a picture", the images are saved to the image directory specified (or the default of "/") . The filenames will be called img_*.tiff (or "img" will be replaced by the value set my "set image filename"). * is a unique number starting with 0.
+
+![scratch broadcast snapblock](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_snapshape.png)
 
 'GETBLOCK' is used to get the block coordinates of the detected colored object.  The values are returned in "sensor value" reporters.  There is one optional signature argument which can be used.  If provided then only blocks matching that signature will be returned.  If no signature is provided then the largest block of any signature will be returned
 
