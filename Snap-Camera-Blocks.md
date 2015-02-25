@@ -32,7 +32,7 @@ and output names are CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UN
 
 ![snap imagedir](https://github.com/10imaging/wiki_images/blob/master/snap_set_filename.png)
 
-'take a picture' is used to take a 300x200 snapshot which is saved to the image directory specified (or the default of "/").  The filenames will be called img_*.tiff (or "img" will be replaced by the value set my "set image filename")  * is a unique number starting with 0.
+'take a picture' is used to take a 300x200 snapshot which is saved to the image directory specified (or the default of "/").  The filenames will be called img_*.tiff (or "img" will be replaced by the value set by "set image filename")  * is a unique number starting with 0.
 
 ![snap take picture](https://github.com/10imaging/wiki_images/blob/master/snap_take_picture.png)
 
