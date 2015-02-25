@@ -36,7 +36,7 @@ and output names are CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UN
 
 ![snap take picture](https://github.com/10imaging/wiki_images/blob/master/snap_take_picture.png)
 
-'take a picture with N blocks' is used to take a 300x200 snapshot that includes a box around the N objects detected.  The largest object will use a blue box and the smaller boxes will be white.  This command has 1 optional argument N.  N is the number of boxes to display.  The default is 1.  As with "take a picture", the images are saved to the image directory specified (or the default of "/") .  The filenames will be called img_*.tiff (or "img" will be replaced by the value set my "set image filename").  * is a unique number starting with 0.
+'take a picture with N blocks' is used to take a 300x200 snapshot that includes a box around the N colored objects detected.  The largest object will use a blue box and the smaller boxes will be white.  This command has 1 optional argument N.  N is the number of boxes to display.  The default is 1.  As with "take a picture", the images are saved to the image directory specified (or the default of "/") .  The filenames will be called img_*.tiff (or "img" will be replaced by the value set my "set image filename").  * is a unique number starting with 0.
 
 ![broadcast camera snap](https://github.com/10imaging/wiki_images/blob/master/snap_picture_w_blocks.png)
 
