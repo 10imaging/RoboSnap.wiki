@@ -1,23 +1,30 @@
 ## Setup commands
 
 #### rs_init() 
-Initializes the RoboSnap camera.  if result=0 then initialization was successful, else there was an error.  This call is required.
+
+Initializes the RoboSnap camera.  If result=0 then initialization was successful, else there was an error.  If there is an error, a PyExc_RuntimeError will also occur.  This call is **required**.  
+
+`result = rs_init()`
 
 ####rs_close()
-Closes the RoboSnap camera.  This is required, otherwise the camera may not start successfully on subsequent runs.
+
+Closes the RoboSnap camera.  This is **required**, otherwise the camera may not start successfully on subsequent runs.
+
+`rs_close()`
 
 ####rs_getFW()
-Get the firmware version.
 
-version = rs_getFW()
+Gets the firmware version and returns it as a string of the form major.minor.build version.  If there is an error, will set a PyExc_RuntimeError.
+
+`version = rs_getFW()`
 
 Example output:
-RoboSnap Firmware Version: 2.0.4
+
+2.0.4
 
 ## Get data from camera
 
 ####rs_getBlocks()
-
 
 ####rs_getShapes
 
@@ -27,15 +34,42 @@ dump_info = rs_dumpBlocks()
 
 ####rs_getNLargeBlocks
 
+Get the largest N blocks for a given color signature.  N is required, color_sig is optional - default is all signatures.
+
+`block = rs_getNLargeBlocks(N,color_sig)`
+
+Examples: 
+
+get the largest block of signature 1
+
+  `block = rs_getNLargeBlocks(1,1)`
+
+get the 5 largest blocks of any color
+
+  `block = rs_getNLargeBlocks(5)`
+
 ####rs_getNLargeShapes
+
 Get the largest N shapes for a given shape_type.  N is required, shape_type is optional - default is all shape_types.
 
-shape = rs_getNLargeShapes(N,shape_type)
+`shape = rs_getNLargeShapes(N,shape_type)`
 
-Example - gets the largest Circle
-  shape = rs_getNLargeShapes(1,1)
-Example - gets the 5 largest of any shape
-  shape = rs_getNLargeShapes(5)
+Examples: 
+
+get the largest Circle
+
+  `shape = rs_getNLargeShapes(1,1)`
+
+Results:  
+    [type:1 w:200 h: 200 x:200 y:200 name:CIRCLE]
+
+get the 2 largest shapes of any type
+
+  `shape = rs_getNLargeShapes(2)`
+
+Results:  
+`[type:4 w:100 h: 100 x:0 y:0 name:RECTANGLE]`  
+`[type:1 w:200 h: 200 x:200 y:200 name:CIRCLE]`
 
 shape_types:
 * ANY      -1
