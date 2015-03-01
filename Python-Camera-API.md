@@ -107,6 +107,8 @@ shape_types:
 * HEPTAGON  7
 * OCTAGON   8
 
+## Capture image commands
+
 ####rs_capture
 
 rs_capture() is used to take a 300x200 snapshot. This first optional parameter is "imagedir" which is the directory to store the file, the default is "/".  The next parameter, "prefix" is optional and will default to "img" and the filename will be "img_*.tiff", where * is a unique number starting with 0.  
