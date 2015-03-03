@@ -3,11 +3,11 @@ The RoboSnap camera is a USB camera that works with lego robotics (currently LEG
 
 RoboSnap can:
 * Find objects of a particular color and provide the location of the object.  This is great for following an object or sorting objects of different sizes and colors.
-* Find objects (and provide location) of a particular shape.  Currently supports Circles, Triangles, Squares, Pentagons, Hexagons, Heptagons and Octagons. 
+* Find objects (and provide location) of a particular shape.  Currently supports Circles, Triangles, Rectangles, Pentagons, Hexagons, Heptagons and Octagons. 
 * Take low resolution (300x200) snapshots
 
 ### Getting Started
-Select the robotics platform you are working with and the programming environment.  Both Scratch and Snap! are supported programming environments.  If you aren't familiar with Snap! it is based on Scratch, but allows users to create their own blocks.  If you are familiar with Scratch, Snap! will look almost identical.  For more information on Snap! see the [Snap! reference manual](http://snap.berkeley.edu/SnapManual.pdf)
+Select the robotics platform you are working with and the programming environment.  Both Scratch and Snap! are supported programming environments as well as Python and C.  If you aren't familiar with Snap! it is based on Scratch, but allows users to create their own blocks.  If you are familiar with Scratch, Snap! will look almost identical.  For more information on Snap! see the [Snap! reference manual](http://snap.berkeley.edu/SnapManual.pdf)
 
 ### Supported robotic platforms
 RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/31313-mindstorms-ev3) and the [Raspberry Pi](http://www.raspberrypi.org/) using DexterIndustries [BrickPi](http://www.dexterindustries.com/BrickPi/) platform.  Sample code is available for these platforms, although any USB based robotics platform can be used.  For support with any platform, please create an issue [here](https://github.com/10imaging/RoboSnap/issues).
