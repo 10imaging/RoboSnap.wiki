@@ -137,7 +137,7 @@ This is the shape data structure, which defines the bounding box of a shape.  Va
 ```C
    struct rs_Shape
    {
-       uint16_t type;      //Shape shape type defines below
+       uint16_t type;      //Shape type defines below
        uint16_t x;         //Center x coordinate of the shape (0-319)
        uint16_t y;         //Center y coordinate of the shape (0-199)
        uint16_t width;     //Width of the bounding box of the shape
@@ -147,8 +147,8 @@ This is the shape data structure, which defines the bounding box of a shape.  Va
 ```
 ####shape type defines
 ```C
-#define RS_UNKNOWN  -1
-#define RS_ANY      -1
+#define RS_UNKNOWN  -1     //Output for unknown shape
+#define RS_ANY      -1     //Input to request any shape
 #define RS_CIRCLE    1
 #define RS_TRIANGLE  3
 #define RS_RECTANGLE 4
