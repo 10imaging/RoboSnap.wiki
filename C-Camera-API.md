@@ -27,14 +27,14 @@ int rs_get_firmware_version(int major, int minor, int build);
 ## Get data from camera
 
 ####rs_get_blocks()
-Get all blocks up to max_blocks. Result is an array of block data in unsorted order.  See struct rs_Block.  Return value is the number of blocks returned.
+Get all blocks up to max_blocks. Result is an array of block data in unsorted order.  See struct [rs_Block](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_block).  Return value is the number of blocks returned.
 
 ```C
 int rs_get_blocks(int max_blocks, struct rs_Block *blocks_out);
 ```
 
 ####rs_get_shapes()
-Get all shapes up to max_shapes.  Result is an array of shape data in unsorted order.  See struct rs_Shape.  Return value is the number of shapes returned.
+Get all shapes up to max_shapes.  Result is an array of shape data in unsorted order.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
 
 ```C
 int rs_get_shapes(int max_shapes, struct rs_Shape *shapes_out);
@@ -50,7 +50,7 @@ int rs_getNLargeBlocks(int N, int color_sig, struct rs_Block *blocks_out);
 
 ####rs_getNLargeShapes()
 
-Get the largest N shapes for a given shape_type.  Result is an array of shape_data, with largest shapes first.  See struct rs_Shape.  Return value is the number of shapes returned.
+Get the largest N shapes for a given shape_type.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
 
 ```C
 int rs_getNLargeShapes(int N, int shape_type, struct rs_Shape *shapes_out);
@@ -67,7 +67,11 @@ int rs_capture(char *fname);
 ```
 
 Example:    
-`result = rs_capture("/images/test.tiff")`  This will capture an image and store it in "/images/test.tiff".    
+This will capture an image and store it in "/images/test.tiff".
+ 
+```C
+result = rs_capture("/images/test.tiff")
+```    
 
 ####rs_capture_w_blocks
 
@@ -78,7 +82,11 @@ int rs_capture_w_blocks(char *fname, int N, int color_sig);
 ```
 
 Example:    
-`result = rs_capture_w_blocks("/images/blocks5.tiff",5,1)`  This will detect the 5 largest objects of signature 1.  The image will be stored in "/images/blocks5.tiff".  
+ This will detect the 5 largest objects of signature 1.  The image will be stored in "/images/blocks5.tiff".
+  
+```C
+result = rs_capture_w_blocks("/images/blocks5.tiff",5,1)
+```  
 
 ####rs_capture_w_shapes
 
@@ -89,45 +97,63 @@ int rs_capture_w_shapes(char *fname, int N, int shape_type)
 ```
 
 Example:    
-`result = rs_capture_w_shapes("/images/test.tiff",5,RS_CIRCLE)`  This will detect the 5 largest circles.  The image will be stored in "/images/test.tiff".  
+This will detect the 5 largest circles.  The image will be stored in "/images/test.tiff".  
 
+```C
+result = rs_capture_w_shapes("/images/test.tiff",5,RS_CIRCLE)
+```
 
-is the tiff filename to store the file, "prefix" is the prefix of the file.  The file will be captured as imagedir/prefix_*.tiff, where * is a unique number starting with 0.  The filename will be returned as "uniqueFname".  
+## Helper Functions
+
+####rs_get_uniqueFilename
+
+Gets a unique tiff filename in directory "imagedir" with "prefix".  The filename will be of the form imagedir/prefix_*.tiff, where * is a unique number starting with 0.  The filename will be returned as "uniqueFname".  
+
+```C
+void rs_get_uniqueFilename(char *imagedir, char *prefix, char *uniqueFname);
+```
+
 ## Structures and types
 
 ####rs_Block
 
- 
+This is the block data structure, which defines the colored block of a given signature.  Valid signatures are 1-7.  A signature of 0 is an empty block.
+
 ```C
    struct rs_Block
    {
-       int signature;
-       int x;
-       int y;
-       int width;
-       int height;
+       int signature;  //Color signature 1-7
+       int x;          //Center x coordinate of block (0-319)
+       int y;          //Center y coordinate of block (0-199)
+       int width;      //Width of the block
+       int height;     //Height of the block
    };
 ```
 
 ####rs_Shape
 
+This is the shape data structure, which defines the bounding box of a shape.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#shape-type-defines).  A shape type of RS_UNKNOWN will not contain shape data.
+
 ```C
    struct rs_Shape
    {
-       uint16_t type;
-       uint16_t x;
-       uint16_t y;
-       uint16_t width;
-       uint16_t height;
-       char     name[10];
+       uint16_t type;      //Shape shape type defines below
+       uint16_t x;         //Center x coordinate of the shape (0-319)
+       uint16_t y;         //Center y coordinate of the shape (0-199)
+       uint16_t width;     //Width of the bounding box of the shape
+       uint16_t height;    //Height of the bounding box of the shape
+       char     name[10];  //Name of the shape
     };
 ```
-shape_types:
-* ANY      -1
-* CIRCLE    1
-* TRIANGLE  3
-* RECTANGLE 4
-* PENTAGON  5
-* HEXAGON   6
-* HEPTAGON  7
-* OCTAGON   8
+####shape type defines
+```C
+#define RS_UNKNOWN  -1
+#define RS_ANY      -1
+#define RS_CIRCLE    1
+#define RS_TRIANGLE  3
+#define RS_RECTANGLE 4
+#define RS_PENTAGON  5
+#define RS_HEXAGON   6
+#define RS_HEPTAGON  7
+#define RS_OCTAGON   8
+```
