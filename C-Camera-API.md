@@ -42,7 +42,7 @@ int rs_get_shapes(int max_shapes, struct rs_Shape *shapes_out);
 
 ####rs_getNLargeBlocks()
 
-Get the largest N blocks for a given color signature (color_sig).  Result is an array of block data, with largest blocks first.  See struct [rs_Block](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_Block).  Return value is the number of blocks returned.
+Get the largest N blocks for a given color signature (color_sig).  Result is an array of block data, with largest blocks first.  See struct [rs_Block](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_block).  Return value is the number of blocks returned.
 
 ```C
 int rs_getNLargeBlocks(int N, int color_sig, struct rs_Block *blocks_out);
