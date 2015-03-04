@@ -50,7 +50,7 @@ int rs_getNLargeBlocks(int N, int color_sig, struct rs_Block *blocks_out);
 
 ####rs_getNLargeShapes()
 
-Get the largest N shapes for a given shape_type.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
+Get the largest N shapes for a given [shape_type](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#shape-type-defines).  Result is an array of shape_data, with largest shapes first.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
 
 ```C
 int rs_getNLargeShapes(int N, int shape_type, struct rs_Shape *shapes_out);
