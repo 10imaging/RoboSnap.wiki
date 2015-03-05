@@ -137,12 +137,12 @@ This is the shape data structure, which defines the bounding box of a shape.  Va
 ```C
    struct rs_Shape
    {
-       uint16_t type;      //Shape type defines below
-       uint16_t x;         //Center x coordinate of the shape (0-319)
-       uint16_t y;         //Center y coordinate of the shape (0-199)
-       uint16_t width;     //Width of the bounding box of the shape
-       uint16_t height;    //Height of the bounding box of the shape
-       char     name[10];  //Name of the shape
+       int  type;      //Shape type defines below
+       int  x;         //Center x coordinate of the shape (0-319)
+       int  y;         //Center y coordinate of the shape (0-199)
+       int  width;     //Width of the bounding box of the shape
+       int  height;    //Height of the bounding box of the shape
+       char name[10];  //Name of the shape
     };
 ```
 ####shape type defines
