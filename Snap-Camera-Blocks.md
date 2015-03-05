@@ -9,8 +9,8 @@ The "get camera block" is similar except it is a command block that takes the re
 
 ![camera get block](https://github.com/10imaging/wiki_images/blob/master/snap_camera_get_block.png)
 
-The "camera shape" reporter is used to get the largest shape found.  The return value is in the form SHAPE/SX/#/SY/#/SW/#/SH#/NAME/$  where # is a floating point value and $ is the name of the shape (CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UNKNOWN).  SX,SY is the center of the shape and SW is the width and SH is the height of the bounding rectangle around the shape.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  
-There is one optional argument which is the shape type to match.  If provided then only a shape matching that type will be returned.  If no value or "ANY" is provided then the largest shape of any type will be returned. 
+The "camera object" reporter is used to get the largest object found.  The return value is in the form OBJECT/X/#/Y/#/W/#/H/#/COLOR/%/SHAPE$  where # is a floating point value and % is the name of the color (RED,BLUE,GREEN,...) and $ is the name of the shape (CIRCLE,TRIANGLE,RECTANGLE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UNKNOWN).  X,Y is the center of the shape and W is the width and H is the height of the bounding rectangle around the shape.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  
+There is two optional arguments which is the color and shape type to match.  If provided then only a object matching that type will be returned.  If no value or "ANY" is provided then the largest shape of any type will be returned. 
 
 ![camera shape reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_shape.png)
 ![camera shape reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_shape_any.png)
