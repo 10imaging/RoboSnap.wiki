@@ -16,12 +16,21 @@ There is two optional arguments which is the color and shape type to match.  If 
 ![camera shape reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_shape_any.png)
 In these examples, the largest shape of any type will be returned.
 
-The "get camera shape" is similar except it is a command block that takes the results of the camera shape reporter and puts them into s_x, s_y, s_w, s_h and s_name up variables.   In this example the largest circle will be returned.
+The "get camera object" is similar except it is a command block that takes the results of the camera object reporter and puts them into x, y, w, h, color and shape variables.   
 
-![camera get circle](https://github.com/10imaging/wiki_images/blob/master/snap_camera_get_shape_circle.png)
+In this example the largest shape of any color will be returned.
 
-Valid shape input names are: ANY,CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON
-and output names are CIRCLE,TRIANGLE,SQUARE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UNKNOWN
+![camera get object](https://github.com/10imaging/wiki_images/blob/master/snap_camera_get_object.png)
+
+In this example the largest blue circle will be returned.
+
+![camera get circle](https://github.com/10imaging/wiki_images/blob/master/snap_camera_get_object_circle.png)
+
+Valid input colors are: ANY, RED, BLUE, GREEN, YELLOW, PURPLE, PINK, MAGENTA, ORANGE, BROWN, BLACK , WHITE, and GREY
+Output Colors include UNKNOWN instead of ANY
+
+Valid input shapes are: ANY,CIRCLE,TRIANGLE,RECTANGLE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON
+and output names include UNKNOWN instead of ANY
 
 #### Looks blocks (picture taking)
 'set image directory' is used to set the directory on the robot to store any captured images.  This is an optional command.  If not set, the default directory is the top level directory "/".  In the example below the directory is set to "/images".
