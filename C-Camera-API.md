@@ -16,28 +16,28 @@ Closes the RoboSnap camera.  This is **required**, otherwise the camera may not 
 void rs_close();
 ```
 
-####rs_get_firmware_version()
+####rs_getFirmwareVersion()
 
 Gets the firmware version and returns major, minor and build version.  If successful will return 0, if there was an error will return a negative number.
 
 ```C
-int rs_get_firmware_version(int major, int minor, int build);
+int rs_getFirmwareVersion(int major, int minor, int build);
 ```
 
 ## Get data from camera
 
-####rs_get_blocks()
+####rs_getBlocks()
 Get all blocks up to max_blocks. Result is an array of block data in unsorted order.  See struct [rs_Block](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_block).  Return value is the number of blocks returned.
 
 ```C
-int rs_get_blocks(int max_blocks, struct rs_Block *blocks_out);
+int rs_getBlocks(int max_blocks, struct rs_Block *blocks_out);
 ```
 
-####rs_get_shapes()
+####rs_getShapes()
 Get all shapes up to max_shapes.  Result is an array of shape data in unsorted order.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
 
 ```C
-int rs_get_shapes(int max_shapes, struct rs_Shape *shapes_out);
+int rs_getShapes(int max_shapes, struct rs_Shape *shapes_out);
 ```
 
 ####rs_getNLargeBlocks()
@@ -105,12 +105,20 @@ result = rs_capture_w_shapes("/images/test.tiff",5,RS_CIRCLE)
 
 ## Helper Functions
 
-####rs_get_uniqueFilename
+####rs_getUniqueFilename
 
 Gets a unique tiff filename in directory "imagedir" with "prefix".  The filename will be of the form imagedir/prefix_*.tiff, where * is a unique number starting with 0.  The filename will be returned as "uniqueFname".  
 
 ```C
-void rs_get_uniqueFilename(char *imagedir, char *prefix, char *uniqueFname);
+void rs_getUniqueFilename(char *imagedir, char *prefix, char *fname);
+```
+
+####rs_getLastFilename
+
+Gets the last tiff filename in directory "imagedir" with "prefix".  The filename will be of the form imagedir/prefix_*.tiff, where * is the largest file.  The filename will be returned as "fname".  If there was no file of this name then -1 will be returned.  If successful 0 will be returned. 
+
+```C
+int rs_getLastFilename(char *imagedir, char *prefix, char *fname);
 ```
 
 ## Structures and types
