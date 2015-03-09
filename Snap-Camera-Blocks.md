@@ -23,7 +23,7 @@ and output names include UNKNOWN instead of ANY
 
 'set image filename' is used to set the prefix of the captured images.  This is an optional command.  If not set, the default prefix is "img". In the example below the filename is test_*.tiff.  * is a unique number starting with 0.  
 
-![snap imagedir](https://github.com/10imaging/wiki_images/blob/master/snap_set_filename.png)
+![snap filename](https://github.com/10imaging/wiki_images/blob/master/snap_set_filename.png)
 
 'take a picture' is used to take a 300x200 snapshot which is saved to the image directory specified (or the default of "/").  The filenames will be called img_*.tiff (or "img" will be replaced by the value set by "set image filename")  * is a unique number starting with 0.
 
@@ -37,9 +37,9 @@ and output names include UNKNOWN instead of ANY
 
 ![broadcast camera snap](https://github.com/10imaging/wiki_images/blob/master/snap_take_picture_shape.png)
 
-Once you have taken a picture you can show it on the Snap! stage with.  This will draw the last picture you have taken using the directory set with ![snap imagedir](https://github.com/10imaging/wiki_images/blob/master/snap_imagedir.png).
+Once you have taken a picture you can show it on the Snap! stage with "show last picture".  This will draw the last picture you have taken using the directory set with ![snap imagedir](https://github.com/10imaging/wiki_images/blob/master/snap_imagedir.png) and prefix set with ![snap filename](https://github.com/10imaging/wiki_images/blob/master/snap_set_filename.png).
 
-![broadcast camera snap](https://github.com/10imaging/wiki_images/blob/master/snap_show_last_picture.png)
+![show last picture](https://github.com/10imaging/wiki_images/blob/master/snap_show_last_picture.png)
 
 #### Control blocks
 
