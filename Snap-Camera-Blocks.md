@@ -1,17 +1,6 @@
 #### Sensing Blocks
 
-The "camera object" reporter is used to get the largest object found.  The return value is in the form OBJECT/X/#/Y/#/W/#/H/#/COLOR/%/SHAPE$  where # is a floating point value and % is the name of the color (RED,BLUE,GREEN,...) and $ is the name of the shape (CIRCLE,TRIANGLE,RECTANGLE,PENTAGON,HEXAGON,HEPTAGON,OCTAGON,UNKNOWN).  X,Y is the center of the shape and W is the width and H is the height of the bounding rectangle around the shape.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  
-There is two optional arguments which is the color and shape type to match.  If provided then only a object matching that type will be returned.  If no value or "ANY" is provided then the largest shape of any type will be returned. 
-
-![camera object reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_object.png)
-![camera object reporter](https://github.com/10imaging/wiki_images/blob/master/snap_camera_object_any.png)
-In these examples, the largest shape of any type will be returned.
-
-![camera object green triangle](https://github.com/10imaging/wiki_images/blob/master/snap_camera_object_green_triangle.png)
-In this case the largest green triangle will be returned.
-
-
-The "get camera object" is similar except it is a command block that takes the results of the camera object reporter and puts them into x, y, w, h, color and shape variables.   
+The "get camera object" is used to get the largest object found.  If color and/or shape are provided then the largest object of that type is returned. The values:  x, y, w, h, color and shape are returned.  x,y is the center of the object and w is the width and h is the height of the bounding box around the object.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  color and shape are the names of color and shape found - or unknown if unable to detect.
 
 In this example the largest shape of any color will be returned.
 
@@ -47,6 +36,10 @@ and output names include UNKNOWN instead of ANY
 'take a picture with N shapes' is used to take a 300x200 snapshot that includes a box around the N shapes detected and the name of the shape written below the box.  The largest shape will use a blue box and the smaller boxes will be white.  This command has 1 optional argument N.  N is the number of boxes to display.  The default is 1.  As with "take a picture", the images are saved to the image directory specified (or the default of "/") .  The filenames will be called img_*.tiff (or "img" will be replaced by the value set my "set image filename").  * is a unique number starting with 0.
 
 ![broadcast camera snap](https://github.com/10imaging/wiki_images/blob/master/snap_take_picture_shape.png)
+
+Once you have taken a picture you can show it on the Snap! stage with.  This will draw the last picture you have taken using the directory set with ![snap imagedir](https://github.com/10imaging/wiki_images/blob/master/snap_imagedir.png).
+
+![broadcast camera snap](https://github.com/10imaging/wiki_images/blob/master/snap_show_last_picture.png)
 
 #### Control blocks
 
