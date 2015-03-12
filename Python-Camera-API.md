@@ -78,24 +78,34 @@ Result:
     `[sig: 1 w:200 h:200 x:200 y:200 a:40000]`    
     `[sig: 1 w: 80 h:100 x: 50 y:100 a:8000]`    
 
-####rs_getNLargeShapes
+####rs_getNLargeObjects
 
-Get the largest N shapes for a given shape_type.  N is required, shape_type is optional - default is all shape_types.  Result is a string of shape_data of the format: [type:%2u w:%3u h:%3u x:%3u name:%s].  Where type is the type of the shape (see below), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and name is the name of the shape.  List is in sorted order, with largest shapes first.
+Get the largest N objects for a given color_type and shape_type.  N is required, color_type and shape_type are optional - default is all color_types and shape_types.  Result is a string of shape_data of the format: [type:%2u w:%3u h:%3u x:%3u name:%s].  Where type is the type of the shape (see below), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and name is the name of the shape.  List is in sorted order, with largest shapes first.
 
-`shape = rs_getNLargeShapes(N,shape_type)`
+`shape = rs_getNLargeObjects(N,color_type,shape_type)`
 
 Example:    
-  `shape = rs_getNLargeShapes(1,1)`  get the largest Circle
+  `shape = rs_getNLargeObjects(1,5,1)`  get the largest Blue Circle
 
 Result:  
 `    [type: 1 w:200 h:200 x:200 y:200 name:CIRCLE]`
 
 Example:    
-  `shape = rs_getNLargeShapes(2)`    get the 2 largest shapes of any type
+  `shape = rs_getNLargeShapes(2)`    get the 2 largest shapes of any type and color
 
 Result:  
 `[type: 4 w:100 h:100 x:  0 y:  0 name:RECTANGLE]`  
 `[type: 1 w:200 h:200 x:200 y:200 name:CIRCLE]`
+
+color_types:
+* RED 1
+* ORANGE 2
+* YELLOW 3
+* GREEN 4
+* BLUE 5
+* PURPLE 6
+* MAGENTA 7
+* PINK 8
 
 shape_types:
 * ANY      -1
