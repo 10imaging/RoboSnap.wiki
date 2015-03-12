@@ -91,7 +91,7 @@ Result:
 `    [type: 1 w:200 h:200 x:200 y:200 name:CIRCLE]`
 
 Example:    
-  `shape = rs_getNLargeShapes(2)`    get the 2 largest shapes of any type and color
+  `shape = rs_getNLargeObjects(2)`    get the 2 largest shapes of any type and color
 
 Result:  
 `[type: 4 w:100 h:100 x:  0 y:  0 name:RECTANGLE]`  
