@@ -43,6 +43,9 @@ The following commands are used with the "run motor position" command.
 ![Position Example](https://github.com/10imaging/wiki_images/blob/master/snap_position_example.png) 
 In this example we reset the position of MA to 0, move MA to position 90 (1/4 turn), wait then turn back to position 0.  If we didn't have the "wait" then we would start moving back to 0 before we even go to 90.
 
+#####NOTE:
+The Raspberry Pi is less accurate than the EV3 with regards to position.  It does not work well with small positional changes.
+
 ####Sensing Blocks
 
 To use the sensor ports on Lego based systems.  First you need to set which sensor is connected to which port (S1, S2, S3, S4) using the "Set Sensor Block"
