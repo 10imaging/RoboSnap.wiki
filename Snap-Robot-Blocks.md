@@ -60,6 +60,17 @@ The following is a list of supported sensors for each platform
 
 ![Sensor Table](https://github.com/10imaging/wiki_images/blob/master/SensorTable.png)
 
+#### Sound Blocks
+
+The "beep robot" block will make a beep sound on the robot.  Note that this is only supported on the Ev3.  There are 2 parameters provided - the first will control the duration of the beep in milliseconds (the default is 180ms) and the second parameter is the number of beeps to make (default is 1).
+
+In the first example, we beep the robot 1 time and in the second case, 3 long beeps.
+
+![beep](https://github.com/10imaging/wiki_images/blob/master/snap_beep.png)
+
+![3 beeps](https://github.com/10imaging/wiki_images/blob/master/snap_3_beeps.png)
+
+
 #### Control Blocks
 
 The robot control block is used internally by the other robot commands to send commands to the robot.  You shouldn't need to use this command directly.
