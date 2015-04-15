@@ -33,7 +33,7 @@
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
-**After the first time use.**Once you have paired your host once, you can follow these steps.
+**After the first time**  Once you have paired your host once, you can follow these steps.
 
 * From the top level menu select "Wireless and Networks"
 * Select "All Network Connections"
