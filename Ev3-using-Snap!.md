@@ -40,7 +40,7 @@
 * You should see the host PC you paired with previously.  If not repeat the steps for first time use.
 * Select Connect.
 
-![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/bluetooth-connect-automatically-selected.png)
+![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/networking-connect-automatically-selected.png)
 
 * Verify that the IP address hasn't changed by looking at the IPv4 tab
 
