@@ -1,9 +1,9 @@
 ### 1. Bring up the Ev3 and connect via Bluetooth
-Use the RoboSnap SD card provided or if you are an advanced user you can build your own SD card with instructions from [Ev3Dev](http://www.ev3dev.org/). 
- 
-First time use.  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
+[Install](https://github.com/10Imaging/wiki_images/blob/master/Ev3_sd_installation.JPG) the RoboSnap SD card provided.
 
-1- Turn on the Ev3 by pressing the center button.
+* Turn on the Ev3 by pressing the center button.
+
+**First time use.**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
 
 * From the top level menu select "Wireless and Networks"
 * Next Select Bluetooth
@@ -12,51 +12,42 @@ First time use.  The first time you use the Ev3 with an new PC (host computer) y
 ![Bluetooth scan](https://github.com/10imaging/wiki_images/blob/master/bluetooth-powered-my-computer.png)
 
 * Scroll down to through the list of devices to find your host PC.  If you do not see it, make sure that Bluetooth is enabled on your PC.
-* Select the Pair button (Not this will only be seen the first time)
+* Select the Pair button (Note this will only be seen the first time)
 * A dialog will pop up on the Ev3 - press "Accept"
 
 ![Bluetooth confirm](https://github.com/10imaging/wiki_images/blob/master/bluetooth-confirm-passkey.png)
 
 * A dialog will also pop on the host PC - select Pair - note your dialog might look slightly different depending on the PC's operating system 
 
-![Bluetooth PC pair](https://github.com/10imaging/wiki_images/blob/master/bluetooth-confirm-passkey.png)
+![Bluetooth PC pair](https://github.com/10imaging/wiki_images/blob/master/Pairing-Request.png)
 
 * Now press "Network Connection"
 
 ![Bluetooth PC pair](https://github.com/10imaging/wiki_images/blob/master/bluetooth-device-network-connection.png)
 
-Continue to Step 2.
+* Select Connect.
 
-Once you have paired your host once, you can follow these steps.
-1- Turn on the Ev3 by pressing the center button.
+![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/networking-connect-automatically-selected.png)
+
+* Find the IP address of the device by looking at the IPv4 tab.  In this case it is 192.168.2.3
+
+![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
+
+**After the first time use.**Once you have paired your host once, you can follow these steps.
+
 * From the top level menu select "Wireless and Networks"
+* Select "All Network Connections"
+* You should see the host PC you paired with previously.  If not repeat the steps for first time use.
+* Select Connect.
 
-2 - You should now be on a menu that looks like
 ![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/bluetooth-connect-automatically-selected.png)
 
-* Select Connect.
-* Find the IP address of the device by looking at the IPv4 tab
+* Verify that the IP address hasn't changed by looking at the IPv4 tab
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
 
-### 2.  Log into Ev3 from host computer
-####On your host computer, bring up a [terminal](https://github.com/10imaging/RoboSnap/wiki/How-to-Bring-up-a-Terminal-Window) window.
-Type:
-
-ssh root@192.168.2.3
-
-password: r00tme
-
-(TODO add picture)
-
-You are now connected to the Ev3!
-
-Type:
-
-Robovision_Snap_Ev3_Start.sh
-
-### 3.  On your host computer bring up Snap! in your browser
+### 2.  On your host computer bring up Snap! in your browser
 Go to http://snap.berkeley.edu/ and select the "Run Snap! now!" button
 
 ![Run Now](https://github.com/10imaging/wiki_images/blob/master/runnow.png)
