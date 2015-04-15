@@ -1,11 +1,14 @@
 ### 1. Bring up the Ev3 and connect via Bluetooth
 [Install](https://github.com/10Imaging/wiki_images/blob/master/Ev3_sd_installation.JPG) the RoboSnap SD card provided.
 
-* Turn on the Ev3 by pressing the center button.
+* With RoboSnap plugged into the USB slot, turn on the Ev3 by pressing the center button.
 
 **First time:**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
 
 * From the top level menu select "Wireless and Networks"
+
+![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
+
 * Next Select Bluetooth
 * and now select "Start Scan"
 
@@ -36,6 +39,9 @@
 **After the first time:**  Once you have paired your host once, you can follow these steps.
 
 * From the top level menu select "Wireless and Networks"
+
+![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
+
 * Select "All Network Connections"
 * You should see the host PC you paired with previously.  If not repeat the steps for first time use.
 * Select Connect.
@@ -65,3 +71,13 @@ This will import the blocks needed to control the camera as well as the robot.
 [Snap! Camera blocks](https://github.com/10Imaging/RoboSnap/wiki/Camera-Blocks-Snap!)
 
 [Snap! Robot blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Snap!)
+
+### 3.  Using RoboSnap with your Ev3
+
+The Ev3 will automatically launch the application to work with Snap!  It expects that the RoboSnap camera was plugged in when the Ev3 was powered on.  If you have unplugged and re-plugged in the RoboSnap camera you need to follow these directions before Snap! will work.
+
+* Go to the top level main menu (you may need to use the back button (top left) several times to get there) and select "File Browser"
+![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
+* Select "restart_robosnap"
+The screen will blink and will be ready once back to the file menu.
+
