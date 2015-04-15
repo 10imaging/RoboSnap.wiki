@@ -1,25 +1,44 @@
 ### 1. Bring up the Ev3 and connect via Bluetooth
 Use the RoboSnap SD card provided or if you are an advanced user you can build your own SD card with instructions from [Ev3Dev](http://www.ev3dev.org/). 
  
+First time use.  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
+
 1- Turn on the Ev3 by pressing the center button.
 
-* Select Bluetooth
-* Select visible
+* From the top level menu select "Wireless and Networks"
+* Next Select Bluetooth
+* and now select "Start Scan"
 
-2- On host computer bring up Bluetooth from System Preferences
+![Bluetooth scan](https://github.com/10imaging/wiki_images/blob/master/bluetooth-powered-my-computer.png)
 
-* You should see the ev3dev device.  Press Pair
+* Scroll down to through the list of devices to find your host PC.  If you do not see it, make sure that Bluetooth is enabled on your PC.
+* Select the Pair button (Not this will only be seen the first time)
+* A dialog will pop up on the Ev3 - press "Accept"
 
-3- On Ev3 accept pairing
+![Bluetooth confirm](https://github.com/10imaging/wiki_images/blob/master/bluetooth-confirm-passkey.png)
 
-4 - Use back button and select network 
-* Make sure that Bluetooth is selected
-* Select Manage connections.
-* Choose the computer you just paired with
-* Go to the IPv4 menu and select change
-* Select the host device to set defaults
+* A dialog will also pop on the host PC - select Pair - note your dialog might look slightly different depending on the PC's operating system 
+
+![Bluetooth PC pair](https://github.com/10imaging/wiki_images/blob/master/bluetooth-confirm-passkey.png)
+
+* Now press "Network Connection"
+
+![Bluetooth PC pair](https://github.com/10imaging/wiki_images/blob/master/bluetooth-device-network-connection.png)
+
+Continue to Step 2.
+
+Once you have paired your host once, you can follow these steps.
+1- Turn on the Ev3 by pressing the center button.
+* From the top level menu select "Wireless and Networks"
+
+2 - You should now be on a menu that looks like
+![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/bluetooth-connect-automatically-selected.png)
+
 * Select Connect.
-* Note the IP address that was selected.  For Mac the default is 192.168.2.3
+* Find the IP address of the device by looking at the IPv4 tab
+
+![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
+
 
 ### 2.  Log into Ev3 from host computer
 ####On your host computer, bring up a [terminal](https://github.com/10imaging/RoboSnap/wiki/How-to-Bring-up-a-Terminal-Window) window.
