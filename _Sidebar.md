@@ -2,8 +2,8 @@
 
 Getting Started
 * [Ev3](https://github.com/10Imaging/RoboSnap/wiki/Ev3-using-Snap!)
-* [BrickPi with Snap!](https://github.com/10Imaging/RoboSnap/wiki/BrickPi-using-Scratch)
 * [BrickPi with Snap!](https://github.com/10Imaging/RoboSnap/wiki/BrickPi-using-Snap!)
+* [BrickPi with Scratch](https://github.com/10Imaging/RoboSnap/wiki/BrickPi-using-Scratch)
 
 Camera APIs
 * [Snap! Camera Blocks](https://github.com/10Imaging/RoboSnap/wiki/Camera-Blocks-Snap!)
