@@ -3,7 +3,7 @@
 
 * Turn on the Ev3 by pressing the center button.
 
-**First time**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
+**First time:**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
 
 * From the top level menu select "Wireless and Networks"
 * Next Select Bluetooth
@@ -33,7 +33,7 @@
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
-**After the first time**  Once you have paired your host once, you can follow these steps.
+**After the first time:**  Once you have paired your host once, you can follow these steps.
 
 * From the top level menu select "Wireless and Networks"
 * Select "All Network Connections"
@@ -56,7 +56,7 @@ You will now see the Snap! application in your browser window.  Select the icon 
 
 ![Snap!](https://github.com/10imaging/wiki_images/blob/master/Snap!shot.png)
 
-Select Import from the File menu and browse to the location of RoboSnapBlocks.xml
+Select Import from the File menu and browse to the location of RoboSnapBlocks.xml or example Snap! project
 
 ![Import!](https://github.com/10imaging/wiki_images/blob/master/SnapImport.png)
 
