@@ -79,5 +79,5 @@ The Ev3 will automatically launch the application to work with Snap!  It expects
 * Go to the top level main menu (you may need to use the back button (top left) several times to get there) and select "File Browser"
 ![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
 * Select "restart_robosnap"
-The screen will blink and will be ready once back to the file menu.
+The screen will go blank and will be ready once back to the file menu.
 
