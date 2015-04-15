@@ -3,7 +3,7 @@
 
 * Turn on the Ev3 by pressing the center button.
 
-**First time use.**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
+**First time**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
 
 * From the top level menu select "Wireless and Networks"
 * Next Select Bluetooth
