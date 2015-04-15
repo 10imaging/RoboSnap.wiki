@@ -62,6 +62,6 @@ Select Import from the File menu and browse to the location of RoboSnapBlocks.xm
 
 This will import the blocks needed to control the camera as well as the robot.
 
-[Snap! Camera blocks](https://github.com/10imaging/RoboSnap/wiki/Snap-Camera-Blocks)
+[Snap! Camera blocks](https://github.com/10Imaging/RoboSnap/wiki/Camera-Blocks-Snap!)
 
-[Snap! Robot blocks](https://github.com/10imaging/RoboSnap/wiki/Snap-Robot-Blocks)
+[Snap! Robot blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Snap!)
