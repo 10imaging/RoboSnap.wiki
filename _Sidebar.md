@@ -1,7 +1,7 @@
 [Home](https://github.com/10Imaging/RoboSnap/wiki)
 
 Getting Started
-* [Ev3 on Mac](https://github.com/10Imaging/RoboSnap/wiki/Ev3-using-Snap!)
+* [Ev3 on Mac](https://github.com/10Imaging/RoboSnap/wiki/Ev3-on-Mac)
 * [Ev3 on Windows](https://github.com/10Imaging/RoboSnap/wiki/Ev3-on-windows)
 * [BrickPi with Snap!](https://github.com/10Imaging/RoboSnap/wiki/BrickPi-using-Snap!)
 * [BrickPi with Scratch](https://github.com/10Imaging/RoboSnap/wiki/BrickPi-using-Scratch)
