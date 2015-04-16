@@ -4,12 +4,12 @@
 **These instructions are for the first time you use the Ev3 with an new PC (host computer)**
 
 * [Install](https://github.com/10Imaging/wiki_images/blob/master/Ev3_sd_installation.JPG) the RoboSnap SD card provided.
-* With a keyboard plugged into the USB slot turn on the Ev3 by pressing the center button.
+* With RoboSnap plugged into the USB slot turn on the Ev3 by pressing the center button.
 * From the top level menu select "Wireless and Networks"
 
 ![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
 
-* On Ev3 make sure bluetooth device is visible
+* On Ev3 make sure bluetooth device is powered and visible
 
 ![Bluetooth visible](https://github.com/10imaging/wiki_images/blob/master/bluetooth-powered-my-computer.png)
 
@@ -24,11 +24,11 @@
 * Should see "robo" device - press "Pair" button
 ![Bluetooth show ](https://github.com/10imaging/wiki_images/blob/master/windows-pair.png)
 
-* Dialog pops up asking for a code - type in a number such as "1234"
+* Dialog pops up asking for a code - type in a number such as "0000"
 
 ![Bluetooth show ](https://github.com/10imaging/wiki_images/blob/master/windows-passcode.png)
 
-* On Ev3 a dialog will pop up asking for the number - type the same number, in this case "1234". And press "Accept".  Note that if you aren't seeing the numbers on the dialog, click the center key on the Ev3 before typing.
+* On Ev3 a dialog will pop up asking for the number - type the same number, in this case "0000". To enter the numbers on the dialog, click the center key on the Ev3 then press the up key, you will see a "0", you can keep pressing up to get other digits.  Use the right key to move to the next character and repeat.  Press the Enter key again when finished and then press "Accept".  You can also attach a keyboard to the USB slot if that is easier.
 
 * Another dialog pops up "Authorize service for W1 AVRCP" - press Accept
 
