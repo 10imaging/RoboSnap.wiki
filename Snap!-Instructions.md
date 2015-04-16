@@ -16,6 +16,12 @@
 
 This will import the blocks needed to control the camera as well as the robot.
 
+* For Snap! to communicate with your robot you will need to set the "robot" variable to either the name of the device (robo.local) or to the ip address that was set during the setup process.
+
+![robot local](https://github.com/10imaging/wiki_images/blob/master/snap_robot_local.png)
+
+![robot ipaddr](https://github.com/10imaging/wiki_images/blob/master/snap_robot_ip_address.png)
+
 [Snap! Camera blocks](https://github.com/10Imaging/RoboSnap/wiki/Camera-Blocks-Snap!)
 
 [Snap! Robot blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Snap!)
