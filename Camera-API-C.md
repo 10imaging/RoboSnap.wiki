@@ -101,7 +101,7 @@ int rs_getLastFilename(char *imagedir, char *prefix, char *ext, char *fname);
 
 ####rs_Shape
 
-This is the shape data structure, which defines the bounding box of a shape.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines).  A shape type of RS_UNKNOWN will not contain shape data.
+This is the shape data structure, which defines the bounding box of a shape.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) as well as [color type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines).
 
 ```C
    struct rs_Shape
