@@ -1,9 +1,9 @@
-### 1. Bring up the Ev3 and connect via Bluetooth
-[Install](https://github.com/10Imaging/wiki_images/blob/master/Ev3_sd_installation.JPG) the RoboSnap SD card provided.
+### 1. Bring up the Ev3 and connect via Bluetooth for the FIRST TIME
+**The first time you use the Ev3 with an new PC (host computer) you will need to do this.**
+
+* [Install](https://github.com/10Imaging/wiki_images/blob/master/Ev3_sd_installation.JPG) the RoboSnap SD card provided.
 
 * With RoboSnap plugged into the USB slot, turn on the Ev3 by pressing the center button.
-
-**First time:**  The first time you use the Ev3 with an new PC (host computer) you will need to do this.
 
 * From the top level menu select "Wireless and Networks"
 
@@ -36,8 +36,10 @@
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
-**After the first time:**  Once you have paired your host once, you can follow these steps.
+### 2.  Bring up the Ev3 and connect via Bluetooth AFTER THE FIRST TIME
+**Once you have paired your host once, you can follow these steps.**
 
+* With RoboSnap plugged into the USB slot, turn on the Ev3 by pressing the center button.
 * From the top level menu select "Wireless and Networks"
 
 ![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
@@ -52,5 +54,5 @@
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
-### 2. Run Snap
+### 3. Run Snap
 [Snap! Instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions)
