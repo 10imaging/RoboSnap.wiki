@@ -40,7 +40,7 @@
 
 ![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/networking-connect-automatically-selected.png)
 
-* Find the IP address of the device by looking at the IPv4 tab.  In this case it is 192.168.2.3
+* Find the IP address of the device by looking at the IPv4 tab.  In this case it is 192.168.2.3.  You can also find the IP address at the top of the Ev3 display.
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
@@ -59,7 +59,7 @@
 
 ![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/networking-connect-automatically-selected.png)
 
-* Verify that the IP address hasn't changed by looking at the IPv4 tab
+* Verify that the IP address hasn't changed by looking at the IPv4 tab. You can also find the IP address at the top of the Ev3 display.
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
