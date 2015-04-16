@@ -18,7 +18,7 @@ RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en
 ![Ev3](https://github.com/10imaging/wiki_images/blob/master/Ev3.jpeg)
 
 The Ev3 can use the web version of Snap!  The following are the setup instructions for Mac and Windows.
-##### [Ev3 setup for the Mac](https://github.com/10Imaging/RoboSnap/wiki/Ev3-using-Snap!)
+##### [Ev3 setup for the Mac](https://github.com/10Imaging/RoboSnap/wiki/Ev3-on-Mac)
 
 ##### [Ev3 setup for windows](https://github.com/10Imaging/RoboSnap/wiki/Ev3-on-windows)
 
