@@ -17,10 +17,11 @@ RoboSnap has been tested on the [LEGO® MINDSTORMS® EV3](http://www.lego.com/en
 
 ![Ev3](https://github.com/10imaging/wiki_images/blob/master/Ev3.jpeg)
 
+The Ev3 can use the web version of Snap!  The following are the setup instructions for Mac and Windows.
+##### [Ev3 setup for the Mac](https://github.com/10Imaging/RoboSnap/wiki/Ev3-using-Snap!)
 
+##### [Ev3 setup for windows](https://github.com/10Imaging/RoboSnap/wiki/Ev3-on-windows)
 
-The Ev3 can use the web version of Snap!
-##### [Using RoboSnap with Snap! on the Ev3](https://github.com/10Imaging/RoboSnap/wiki/Ev3-using-Snap!)
 #### BrickPi 
 The [BrickPi](http://www.dexterindustries.com/BrickPi/) developed by Dexter Industries is a slide-on board that turns your [Raspberry Pi](http://www.raspberrypi.org/) into a robot.  The BrickPi helps you connect LEGO® MINDSTORMS® sensors, motors, and parts to easily turn your credit card size computer into a powerful robot.
 
