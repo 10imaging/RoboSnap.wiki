@@ -27,7 +27,7 @@ int rs_getFirmwareVersion(int major, int minor, int build);
 ## Get data from camera
 
 ####rs_getShapes()
-Get all shapes up to max_shapes of a specified color or RS_ANY for any color.  Result is an array of shape data in unsorted order.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
+Get all shapes up to max_shapes of a specified color or RS_ANY for any color.  Result is an array of shape data in unsorted order.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_shape).  Return value is the number of shapes returned.
 
 ```C
 int rs_getShapes(int max_shapes, int colors, struct rs_Shape *shapes_out);
@@ -35,7 +35,7 @@ int rs_getShapes(int max_shapes, int colors, struct rs_Shape *shapes_out);
 
 ####rs_getNLargeObjects()
 
-Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#color-type-defines) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#shape-type-defines).  RS_ANY can be used for color_type or shape_type if any color or shape can be used.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#rs_shape).  Return value is the number of shapes returned.
+Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines).  RS_ANY can be used for color_type or shape_type if any color or shape can be used.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_shape).  Return value is the number of shapes returned.
 
 ```C
 int rs_getNLargeShapes(int N, int color_type, int shape_type, struct rs_Shape *shapes_out);
@@ -60,7 +60,7 @@ result = rs_capture("/images/test.png")
 
 ####rs_capture_w_shapes
 
-rs_capture_w_shapes() is used to take a 300x200 snapshot that includes a box around the N shapes detected and the name of the color and shape written below the box. The largest shape will use a blue box and the smaller boxes will be white. "fname" is the full path of the .png file to store the image.    "N" is the maximum shapes to detect.  ["color_type"](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#color-type-defines) is the color to detect or RS_ANY for all colors and ["shape_type"](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#shape-type-defines) is the shape type to detect or RS_ANY to find all shapes. 
+rs_capture_w_shapes() is used to take a 300x200 snapshot that includes a box around the N shapes detected and the name of the color and shape written below the box. The largest shape will use a blue box and the smaller boxes will be white. "fname" is the full path of the .png file to store the image.    "N" is the maximum shapes to detect.  ["color_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) is the color to detect or RS_ANY for all colors and ["shape_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) is the shape type to detect or RS_ANY to find all shapes. 
 
 ```C
 int rs_capture_w_shapes(char *fname, int N, int color_type, int shape_type)
@@ -101,7 +101,7 @@ int rs_getLastFilename(char *imagedir, char *prefix, char *ext, char *fname);
 
 ####rs_Shape
 
-This is the shape data structure, which defines the bounding box of a shape.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/C-Camera-API#shape-type-defines).  A shape type of RS_UNKNOWN will not contain shape data.
+This is the shape data structure, which defines the bounding box of a shape.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines).  A shape type of RS_UNKNOWN will not contain shape data.
 
 ```C
    struct rs_Shape
