@@ -1,16 +1,16 @@
 ### 1.  Download the example snap projects
-[download zip file](https://github.com/10Imaging/RoboSnap/archive/master.zip)
+* [download zip file](https://github.com/10Imaging/RoboSnap/archive/master.zip)
 
 ### 2.  On your host computer bring up Snap! in your browser
-Go to http://snap.berkeley.edu/ and select the "Run Snap! now!" button
+* Go to http://snap.berkeley.edu/ and select the "Run Snap! now!" button
 
 ![Run Now](https://github.com/10imaging/wiki_images/blob/master/runnow.png)
 
-You will now see the Snap! application in your browser window.  Select the icon that looks like a piece of paper on the top left side.
+* You will now see the Snap! application in your browser window.  Select the icon that looks like a piece of paper on the top left side.
 
 ![Snap!](https://github.com/10imaging/wiki_images/blob/master/Snap!shot.png)
 
-Select Import from the File menu and browse to the location of RoboSnapBlocks.xml that you downloaded from the zip file in step 1 to import the Snap! blocks or import one of the example projects.
+* Select Import from the File menu and browse to the location of RoboSnapBlocks.xml that you downloaded from the zip file in step 1 to import the Snap! blocks or import one of the example projects.
 
 ![Import!](https://github.com/10imaging/wiki_images/blob/master/SnapImport.png)
 
