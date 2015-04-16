@@ -52,5 +52,5 @@
 
 ![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
-
-[Snap! Instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions)
+### 2. Run Snap
+####[Snap! Instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions)
