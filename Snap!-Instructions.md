@@ -1,4 +1,7 @@
-### 1.  On your host computer bring up Snap! in your browser
+### 1.  Download the example snap projects
+[download zip file](https://github.com/10Imaging/RoboSnap/archive/master.zip)
+
+### 2.  On your host computer bring up Snap! in your browser
 Go to http://snap.berkeley.edu/ and select the "Run Snap! now!" button
 
 ![Run Now](https://github.com/10imaging/wiki_images/blob/master/runnow.png)
@@ -7,7 +10,7 @@ You will now see the Snap! application in your browser window.  Select the icon 
 
 ![Snap!](https://github.com/10imaging/wiki_images/blob/master/Snap!shot.png)
 
-Select Import from the File menu and browse to the location of RoboSnapBlocks.xml or example Snap! project
+Select Import from the File menu and browse to the location of RoboSnapBlocks.xml that you downloaded from the zip file in step 1 to import the Snap! blocks or import one of the example projects.
 
 ![Import!](https://github.com/10imaging/wiki_images/blob/master/SnapImport.png)
 
@@ -17,7 +20,7 @@ This will import the blocks needed to control the camera as well as the robot.
 
 [Snap! Robot blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Snap!)
 
-### 2.  Using RoboSnap with your Ev3
+### 3.  Using RoboSnap with your Ev3
 
 The Ev3 will automatically launch the application to work with Snap!  It expects that the RoboSnap camera was plugged in when the Ev3 was powered on.  If you have unplugged and re-plugged in the RoboSnap camera you need to follow these directions before Snap! will work.
 
