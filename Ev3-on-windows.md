@@ -28,13 +28,21 @@
 
 ![Bluetooth show ](https://github.com/10imaging/wiki_images/blob/master/windows-passcode.png)
 
-On Ev3 a dialog will pop up asking for the number - type "1234". And "Accept".  Note that if you aren't seeing the numbers on the dialog, click the center key on the Ev3 before typing.
+* On Ev3 a dialog will pop up asking for the number - type the same number, in this case "1234". And press "Accept".  Note that if you aren't seeing the numbers on the dialog, click the center key on the Ev3 before typing.
 
-Another dialog pops up "Authorize service for W1 AVRCP" - press Accept
+* Another dialog pops up "Authorize service for W1 AVRCP" - press Accept
 
-All Network connections
-Select host PC device
-Select "Connect"
+* Now press "Network Connection"
+
+![Bluetooth PC pair](https://github.com/10imaging/wiki_images/blob/master/bluetooth-device-network-connection.png)
+
+* Select Connect.
+
+![Bluetooth connect](https://github.com/10imaging/wiki_images/blob/master/networking-connect-automatically-selected.png)
+
+* Find the IP address of the device by looking at the IPv4 tab.  In this case it is 192.168.2.3
+
+![IPv4 tab](https://github.com/10imaging/wiki_images/blob/master/networking-ipv4-tab.png)
 
 
 **After the first time:**  Once you have paired your host once, you can follow these steps.
