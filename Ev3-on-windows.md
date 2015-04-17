@@ -66,3 +66,6 @@
 
 ### 3. Run Snap
 [Snap! Instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions)
+
+### 4. To Power off the Ev3
+Press the back button (button on top left) until you see the menu to power off.  To reboot the Ev3 press the center button and the back button at the same time.
