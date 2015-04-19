@@ -72,17 +72,25 @@ Example:
 Example:    
 `result = rs_capture("/images","test")`   The image will be stored in "/images/test_*.png".  The result will be the string "Image saved to /images/test_0.png" or will be an error message if there was an error.
 
-####rs_capture_w_shapes
+####rs_capture_w_objects
 
-rs_capture_w_shapes() is used to take a 300x200 snapshot that includes a box around the N shapes detected and the name of the shape written below the box. The largest shape will use a blue box and the smaller boxes will be white. This first optional parameter is "imagedir" which is the directory to store the file.  The next parameter, "prefix" is optional and will default to "img" and the filename will be "img_*.tiff", where * is a unique number starting with 0.  "N" is the maximum shapes to detect, and defaults to 1.  "shape_type" is the shape type to detect,  the default is all types. 
+rs_capture_w_objects() is used to take a 300x200 snapshot that includes a box around the N objects detected and the name of the color and shape written below the box. The largest object will use a blue box and the smaller boxes will be white. This first optional parameter is "imagedir" which is the directory to store the file.  The next parameter, "prefix" is optional and will default to "img" and the filename will be "img_*.png", where * is a unique number starting with 0.  "N" is the maximum shapes to detect, and defaults to 1.  [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type) is the color and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type) is the shape to detect,  the default is any color or shape. 
 
-`result = rs_capture_w_shapes(imagedir, prefix, N, shape_type)`
-
-Example:    
-`result = rs_capture_w_shapes()`  This will detect the largest shape of any type.  The image will be stored in "/img_*.png".  The result will be the string "Image saved to /img_0.png" or will be an error message if there was an error.
+`result = rs_capture_w_objects(imagedir, prefix, N, color_type, shape_type)`
 
 Example:    
-`result = rs_capture_w_shapes("/images","test",5,1)`  This will detect the 5 largest circles.  The image will be stored in "/images/test_*.png".  The result will be the string "Image saved to /images/test_0.tiff" or will be an error message if there was an error.
+`result = rs_capture_w_objects()`  This will detect the largest object of any color and shape.  The image will be stored in "/img_*.png".  The result will be the string "Image saved to /img_0.png" or will be an error message if there was an error.
+
+Example:    
+`result = rs_capture_w_shapes("/images","test",5,6,1)`  This will detect the 5 largest purple circles.  The image will be stored in "/images/test_*.png".  The result will be the string "Image saved to /images/test_0.png" or will be an error message if there was an error.
+
+## Helper Commands
+
+####rs_getLastFilename
+
+Gets the last png filename in directory "imagedir" with "prefix".  The filename will be of the form imagedir/prefix_*.png, where * is the largest number.  The filename will be returned as "fname".  If there was no file of this name then -1 will be returned. 
+
+`  fname = rs_getLastFilename(imagedir, prefix)`
 
 ### Constants
 
