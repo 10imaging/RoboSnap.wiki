@@ -96,7 +96,7 @@ Example:
 * PURPLE 6
 * PINK 7
 
-####shape_type
+#### shape_type
 * ANY      -1
 * CIRCLE    1
 * TRIANGLE  3
