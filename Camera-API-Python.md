@@ -23,23 +23,10 @@ Example output:
 
 ## Get data from camera
 
-####rs_getBlocks()
-Get all blocks for a given color signature. color_sig is optional - default is all signatures. Result is a string of block_data of the format: %2u [sig:%2u w:%3u h:%3u x:%3u a:%3u]. Where sig is the color signature of the block, w and h are the width and height of the bounding rectangle of the block, and x and y are the center of the block and a is the area of the bounding rectangle.  List is unsorted.
-
-`block_data = rs_getBlocks(color_sig)`
-
-Example:    
-`block_data = rs_getBlocks(2)` get blocks of signature 2
-
-Result:    
-`0 [sig: 2 w:200 h:200 x:200 y:200 a:40000]`    
-`1 [sig: 2 w:100 h: 50 x: 20 y: 50 a:5000]`
-
-
 ####rs_getShapes
-Get all shapes for a given shape_type.  shape_type is optional - default is all shape_types.  Result is a string of shape_data of the format: %2u [type:%2u w:%3u h:%3u x:%3u name:%s].  Where the first value is an index.  type is the type of the shape (see below), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and name is the name of the shape.  List is unsorted.
+Get all shapes for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color-type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape-type).  color_type is optional - default is all colors.  shape_type is optional - default is all shape_types.  Result is a string of shape_data of the format: %2u [type:%2u ctype:%2u w:%3u h:%3u x:%3u name:%s].  Where the first value is an index.  type is the type of the shape (see below) and ctype is the color type, w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and name is the name of the shape.  List is unsorted.
 
-`shape = rs_getShapes(shape_type)`
+`shape = rs_getShapes(color_type,shape_type)`
 
 Example:    
   `shape = rs_getShapes(3)`  get all triangles
@@ -58,25 +45,6 @@ shape_types:
 * HEPTAGON  7
 * OCTAGON   8
 
-####rs_getNLargeBlocks
-
-Get the largest N blocks for a given color signature.  N is required, color_sig is optional - default is all signatures.  Result is a string of block_data of the format: [sig:%2u w:%3u h:%3u x:%3u a:%3u].  Where sig is the color signature of the block, w and h are the width and height of the bounding rectangle of the block, and x and y are the center of the block and a is the area of the bounding rectangle.  List is in sorted order, with largest blocks first.
-
-`block_data = rs_getNLargeBlocks(N,color_sig)`
-
-Example:     
-  `block_data = rs_getNLargeBlocks(1,1)`  get the largest block of signature 1
-
-Result:    
-    `[sig: 1 w:200 h:200 x:200 y:200 a:40000]`
-
-Example:    
-  `block_data = rs_getNLargeBlocks(3)`  get the 5 largest blocks of any color
-
-Result:    
-    `[sig: 2 w:100 h:200 x:100 y: 50 a:20000]`    
-    `[sig: 1 w:200 h:200 x:200 y:200 a:40000]`    
-    `[sig: 1 w: 80 h:100 x: 50 y:100 a:8000]`    
 
 ####rs_getNLargeObjects
 
@@ -97,17 +65,16 @@ Result:
 `[type: 4 w:100 h:100 x:  0 y:  0 name:RECTANGLE]`  
 `[type: 1 w:200 h:200 x:200 y:200 name:CIRCLE]`
 
-color_types:
+#### color_types:
 * RED 1
 * ORANGE 2
 * YELLOW 3
 * GREEN 4
 * BLUE 5
 * PURPLE 6
-* MAGENTA 7
-* PINK 8
+* PINK 7
 
-shape_types:
+####shape_types:
 * ANY      -1
 * CIRCLE    1
 * TRIANGLE  3
