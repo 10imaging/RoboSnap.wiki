@@ -24,7 +24,7 @@ Example output:
 ## Get data from camera
 
 ####rs_getObjects
-Get all objects of a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color-type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape-type).  color_type and shape_type are optional - default is all colors and shapes.  Result is a string of shape_data of the format: [type:%2u ctype:%2u w:%3u h:%3u x:%3u color:%s name:%s].  Where type is the [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape-type) and ctype is the [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color-type), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and color is the color_name and name shape_name.  List is unsorted.
+Get all objects of a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type).  color_type and shape_type are optional - default is all colors and shapes.  Result is a string of shape_data of the format: [type:%2u ctype:%2u w:%3u h:%3u x:%3u color:%s name:%s].  Where type is the [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type) and ctype is the [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and color is the color_name and name shape_name.  List is unsorted.
 
 `shape = rs_getShapes(color_type,shape_type)`
 
@@ -37,7 +37,7 @@ Result:
 
 ####rs_getNLargeObjects
 
-Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color-type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape-type).  N is required, color_type and shape_type are optional - default is all color_types and shape_types.  Result is a string of shape_data of the format: [type:%2u ctype:%2u w:%3u h:%3u x:%3u color:%s shape:%s].  Where type is the [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape-type) and ctype is the [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color-type), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and color is the name of the color and shape is the name of the shape.  List is in sorted order, with largest shapes first.
+Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type).  N is required, color_type and shape_type are optional - default is all color_types and shape_types.  Result is a string of shape_data of the format: [type:%2u ctype:%2u w:%3u h:%3u x:%3u color:%s shape:%s].  Where type is the [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type) and ctype is the [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and color is the name of the color and shape is the name of the shape.  List is in sorted order, with largest shapes first.
 
 `shape = rs_getNLargeObjects(N,color_type,shape_type)`
 
@@ -75,10 +75,10 @@ rs_capture_w_shapes() is used to take a 300x200 snapshot that includes a box aro
 `result = rs_capture_w_shapes(imagedir, prefix, N, shape_type)`
 
 Example:    
-`result = rs_capture_w_shapes()`  This will detect the largest shape of any type.  The image will be stored in "/img_*.tiff".  The result will be the string "Image saved to /img_0.tiff" or will be an error message if there was an error.
+`result = rs_capture_w_shapes()`  This will detect the largest shape of any type.  The image will be stored in "/img_*.tiff".  The result will be the string "Image saved to /img_0.png" or will be an error message if there was an error.
 
 Example:    
-`result = rs_capture_w_shapes("/images","test",5,1)`  This will detect the 5 largest circles.  The image will be stored in "/images/test_*.tiff".  The result will be the string "Image saved to /images/test_0.tiff" or will be an error message if there was an error.
+`result = rs_capture_w_shapes("/images","test",5,1)`  This will detect the 5 largest circles.  The image will be stored in "/images/test_*.png".  The result will be the string "Image saved to /images/test_0.tiff" or will be an error message if there was an error.
 
 ### Constants
 
