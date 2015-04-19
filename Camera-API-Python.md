@@ -82,7 +82,7 @@ Example:
 
 ### Constants
 
-#### color_type:
+#### color_type
 * ANY -1
 * RED 1
 * ORANGE 2
@@ -92,7 +92,7 @@ Example:
 * PURPLE 6
 * PINK 7
 
-####shape_type:
+####shape_type
 * ANY      -1
 * CIRCLE    1
 * TRIANGLE  3
