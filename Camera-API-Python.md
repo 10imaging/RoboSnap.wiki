@@ -24,7 +24,8 @@ Example output:
 ## Get data from camera
 
 ####rs_getObjects
-Get all objects of a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type).  color_type and shape_type are optional - default is all colors and shapes.  Result is a string of shape_data of the format: [type:%2u ctype:%2u w:%3u h:%3u x:%3u color:%s name:%s].  Where type is the [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type) and ctype is the [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and color is the color_name and name shape_name.  List is unsorted.
+Get all objects of a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type).  color_type and shape_type are optional - default is all colors and shapes.  Result is a string of shape_data of the format: [type:%2u ctype:%2u w:%3u h:%3u x:%3u color:%s name:%s].  Where type is the 
+[shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#shape_type) and ctype is the [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-Python#color_type), w and h are the width and height of the bounding rectangle of the shape, and x and y are the center of the shape and color is the color_name and name shape_name.  List is unsorted.
 
 `shape = rs_getShapes(color_type,shape_type)`
 
