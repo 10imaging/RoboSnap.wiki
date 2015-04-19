@@ -101,4 +101,3 @@ Example:
 * HEXAGON   6
 * HEPTAGON  7
 * OCTAGON   8
-
