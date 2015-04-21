@@ -2,8 +2,7 @@
 The RoboSnap camera is a USB camera that works with lego robotics (currently LEGO® MINDSTORMS® EV3 and RaspberryPi + BrickPi).  It was designed to be simple enough to be used by school aged children (8 and up) to provide vision for their robots!   
 
 RoboSnap can:
-* Find objects of a particular color and provide the location of the object.  This is great for following an object or sorting objects of different sizes and colors.
-* Find objects (and provide location) of a particular shape.  Currently supports Circles, Triangles, Rectangles, Pentagons, Hexagons, Heptagons and Octagons. 
+* Detect objects of a specified color and/or shape and provide the location and size of the object.  This is great for following an object or sorting objects of different sizes and colors.  Supports Circles, Triangles, Rectangles, Pentagons, Hexagons, Heptagons and Octagons. 
 * Take low resolution (300x200) snapshots
 
 ### Getting Started
