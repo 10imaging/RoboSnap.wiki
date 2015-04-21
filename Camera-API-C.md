@@ -26,19 +26,19 @@ int rs_getFirmwareVersion(int major, int minor, int build);
 
 ## Get data from camera
 
-####rs_getShapes()
-Get all shapes up to max_shapes of a specified color or RS_ANY for any color.  Result is an array of shape data in unsorted order.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_shape).  Return value is the number of shapes returned.
+####rs_getObjects()
+Get all objects up to max_objects of a specified color or RS_ANY for any color.  Result is an array of object data in unsorted order.  See struct [rs_Object](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_object).  Return value is the number of objects returned.
 
 ```C
-int rs_getShapes(int max_shapes, int colors, struct rs_Shape *shapes_out);
+int rs_getShapes(int max_objects, int colors, struct rs_Object *objects_out);
 ```
 
 ####rs_getNLargeObjects()
 
-Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines).  RS_ANY can be used for color_type or shape_type if any color or shape can be used.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Shape](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_shape).  Return value is the number of shapes returned.
+Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines).  RS_ANY can be used for color_type or shape_type if any color or shape can be used.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Object](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_object).  Return value is the number of shapes returned.
 
 ```C
-int rs_getNLargeShapes(int N, int color_type, int shape_type, struct rs_Shape *shapes_out);
+int rs_getNLargeShapes(int N, int color_type, int shape_type, struct rs_Object *objects_out);
 ```
 
 ## Capture image commands
@@ -58,19 +58,19 @@ This will capture an image and store it in "/images/test.png".
 result = rs_capture("/images/test.png")
 ```    
 
-####rs_capture_w_shapes
+####rs_capture_w_objects
 
-rs_capture_w_shapes() is used to take a 300x200 snapshot that includes a box around the N shapes detected and the name of the color and shape written below the box. The largest shape will use a blue box and the smaller boxes will be white. "fname" is the full path of the .png file to store the image.    "N" is the maximum shapes to detect.  ["color_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) is the color to detect or RS_ANY for all colors and ["shape_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) is the shape type to detect or RS_ANY to find all shapes. 
+rs_capture_w_objects() is used to take a 300x200 snapshot that includes a box around the N objects detected and the name of the color and shape written below the box. The largest object will use a blue box and the smaller boxes will be white. "fname" is the full path of the .png file to store the image.    "N" is the maximum shapes to detect.  ["color_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) is the color to detect or RS_ANY for all colors and ["shape_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) is the shape type to detect or RS_ANY to find all shapes. 
 
 ```C
-int rs_capture_w_shapes(char *fname, int N, int color_type, int shape_type)
+int rs_capture_w_objects(char *fname, int N, int color_type, int shape_type)
 ```
 
 Example:    
 This will detect the 5 largest circles of any color.  The image will be stored in "/images/test.png".  
 
 ```C
-result = rs_capture_w_shapes("/images/test.png",5,RS_ANY,RS_CIRCLE)
+result = rs_capture_w_objects("/images/test.png",5,RS_ANY,RS_CIRCLE)
 ```
 
 ## Helper Functions
@@ -99,21 +99,21 @@ int rs_getLastFilename(char *imagedir, char *prefix, char *ext, char *fname);
 
 ## Structures and types
 
-####rs_Shape
+####rs_Object
 
-This is the shape data structure, which defines the bounding box of a shape.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) as well as [color type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines).
+This is the object data structure, which defines the bounding box of an object.  Objects have a color and shape associated with them.  Valid shapes are defined below in [shape type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) as well as [color type defines](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines).
 
 ```C
-   struct rs_Shape
+   struct rs_Object
    {
-       int  type;          //Shape type defines below
        int  x;              //Center x coordinate of the shape (0-319)
        int  y;              //Center y coordinate of the shape (0-199)
        int  width;          //Width of the bounding box of the shape
        int  height;         //Height of the bounding box of the shape
        int  color_type;     //Color type defines below
        char color_name[10]; //Color name
-       char name[10];       //Name of the shape
+       int  shape_type;     //Shape type defines below
+       char shape_name[10]; //Name of the shape
     };
 ```
 ####shape type defines
