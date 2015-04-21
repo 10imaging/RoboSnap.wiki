@@ -1,6 +1,6 @@
 #### Sensing Blocks
 
-The "get object" block is used to get the largest object found.  If color and/or shape are provided then the largest object of that type is returned. The values:  x, y, w, h, color and shape are returned.  x,y is the center of the object and w is the width and h is the height of the bounding box around the object.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  color and shape are the names of color and shape found - or unknown if unable to detect.
+The "get object" block is used to get the largest object found.  If color and/or shape are provided then the largest object of that type is returned. The values:  x, y, w, h, color and shape are returned.  x,y is the center of the object and w is the width and h is the height of the bounding box around the object.  The coordinates are based on the snap coordinate system (-240 to 240 in X and -180 to 180 in Y).  Color and shape are the names of color and shape found - or UNKNOWN if unable to detect.
 
 In this example the largest shape of any color will be returned.
 
