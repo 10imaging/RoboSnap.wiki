@@ -14,7 +14,7 @@
 
 ![scratch broadcast snapobject](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_snapobject.png) Takes an images and draws a box around the largest object of any color and shape.
 
-![scratch broadcast snapobject rectangle](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_snapobject_3_rectanlges.png) Takes an images and draws a box around the 3 largest rectangles of any color.
+![scratch broadcast snapobject rectangle](https://github.com/10imaging/wiki_images/blob/master/scratch_broadcast_snapobject_3_rectangles.png) Takes an images and draws a box around the 3 largest rectangles of any color.
 
 "GETOBJECT" is used to get the largest object detected.  The values are returned in "sensor value" reporters.  There is an optional color_type and shape type argument.  Valid color types are: ANY, RED, ORANGE, YELLOW, GREEN, BLUE, PURPLE, and PINK.  Valid Shape types are:  CIRCLE, TRIANGLE, SQUARE, PENTAGON, HEXAGON, HEPTAGON, OCTAGON. If provided then only blocks matching the color and shape will be returned.  If no color type or ANY is provided then the largest object of any color will be returned.  If no shape type or ANY is provided then the largest shape of any type will be returned
 
