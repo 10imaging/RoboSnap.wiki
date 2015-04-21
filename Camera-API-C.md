@@ -58,12 +58,12 @@ This will capture an image and store it in "/images/test.png".
 result = rs_capture("/images/test.png")
 ```    
 
-####rs_capture_w_objects
+####rs_captureObjects
 
-rs_capture_w_objects() is used to take a 300x200 snapshot that includes a box around the N objects detected and the name of the color and shape written below the box. The largest object will use a blue box and the smaller boxes will be white. "fname" is the full path of the .png file to store the image.    "N" is the maximum shapes to detect.  ["color_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) is the color to detect or RS_ANY for all colors and ["shape_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) is the shape type to detect or RS_ANY to find all shapes. 
+rs_captureObjects() is used to take a 300x200 snapshot that includes a box around the N objects detected and the name of the color and shape written below the box. The largest object will use a blue box and the smaller boxes will be white. "fname" is the full path of the .png file to store the image.    "N" is the maximum shapes to detect.  ["color_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) is the color to detect or RS_ANY for all colors and ["shape_type"](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines) is the shape type to detect or RS_ANY to find all shapes. 
 
 ```C
-int rs_capture_w_objects(char *fname, int N, int color_type, int shape_type)
+int rs_captureObjects(char *fname, int N, int color_type, int shape_type)
 ```
 
 Example:    
