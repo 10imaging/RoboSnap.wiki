@@ -96,13 +96,13 @@ Gets the last png filename in directory "imagedir" with "prefix".  The filename 
 
 #### color_type
 * ANY -1
-* RED 1
-* ORANGE 2
-* YELLOW 3
-* GREEN 4
-* BLUE 5
-* PURPLE 6
-* PINK 7
+* RED 0
+* ORANGE 1
+* YELLOW 2
+* GREEN 3
+* BLUE 4
+* PURPLE 5
+* PINK 6
 
 #### shape_type
 * ANY      -1
