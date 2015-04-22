@@ -130,12 +130,12 @@ This is the object data structure, which defines the bounding box of an object. 
 ```
 ####color type defines
 ```C
-#define RS_RED       1
-#define RS_ORANGE    2
-#define RS_YELLOW    3
-#define RS_GREEN     4
-#define RS_BLUE      5
-#define RS_PURPLE    6
-#define RS_PINK      7
+#define RS_RED       0
+#define RS_ORANGE    1
+#define RS_YELLOW    2
+#define RS_GREEN     3
+#define RS_BLUE      4
+#define RS_PURPLE    5
+#define RS_PINK      6
 #define RS_NUM_COLORS  7
 ```
