@@ -1,20 +1,22 @@
 ### 1.  Download the example snap projects
 * [download zip file](https://github.com/10Imaging/RoboSnap/archive/master.zip)
+This will copy the RoboSnap-master.zip file to your computer.  Click on this file to unzip it and note where it is located - for example downloads/RoboSnap-master.
 
 ### 2.  On your host computer bring up Snap! in your browser
-* Go to http://snap.berkeley.edu/ and select the "Run Snap! now!" button
-
-![Run Now](https://github.com/10imaging/wiki_images/blob/master/runnow.png)
+* Type http://snap.berkeley.edu/run in your browser
 
 * You will now see the Snap! application in your browser window.  Select the icon that looks like a piece of paper on the top left side.
 
 ![Snap!](https://github.com/10imaging/wiki_images/blob/master/Snap!shot.png)
 
-* Select Import from the File menu and browse to the location of RoboSnapBlocks.xml that you downloaded from the zip file in step 1 to import the Snap! blocks or import one of the example projects.
+* Select Import from the File menu and browse to the location of Basic.xml from the zip file you downloaded in step 1 (for example Downloads/RoboSnap-master/examples/snap_projects/Basic.xml).  This will help you get the basic camera and motor control.  You can also try other examples from the download or start with the basic blocks from RoboSnapBlocks.xml. 
 
 ![Import!](https://github.com/10imaging/wiki_images/blob/master/SnapImport.png)
 
-This will import the blocks needed to control the camera as well as the robot.
+The following examples are described in further detail.  Basic is recommended for your first time.
+
+[Snap! Basic example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
+
 
 * For Snap! to communicate with your robot you will need to set the "robot" variable to either the name of the device (robo.local) or to the ip address that was set during the setup process.
 
