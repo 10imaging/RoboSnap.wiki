@@ -15,7 +15,7 @@ This will copy the RoboSnap-master.zip file to your computer.  Click on this fil
 
 The following examples are described in further detail.  Basic is recommended for your first time.
 
-[Snap! Basic example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
+* [Basic example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
 
 
 * For Snap! to communicate with your robot you will need to set the "robot" variable to either the name of the device (robo.local) or to the ip address that was set during the setup process.
