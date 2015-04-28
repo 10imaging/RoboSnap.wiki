@@ -22,11 +22,15 @@ We also set the speed variable so that we can use it throughout the rest of the 
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_5.png) The left arrow key moves to the left by stopping the right motor MA and only setting the left motor MD to the speed value of 15.
 
-* The next section provides examples on how to use the RoboSnap camera.  Remember that RoboSnap should already be plugged into the USB slot before starting your robot. For Ev3 see [instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions#3--using-robosnap-with-your-ev3)if you haven't plugged in your camera on startup 
+![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_6.png) The space key will stop both motors MA and MD.
 
-![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_6.png)
-![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_7.png)
-![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_8.png)
+* The next section provides examples on how to use the RoboSnap camera.  Remember that RoboSnap should already be plugged into the USB slot before starting your robot. For Ev3 see [instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions#3--using-robosnap-with-your-ev3) if you haven't plugged in your camera on startup 
+
+![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_7.png) Pressing the "p" key will take a picture and view it on the Snap! stage.
+
+![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_8.png) Pressing the "o" key will get an object and "say" what the color and shape are.
+
+![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_9.png) Pressing the "s" key will take a picture and draw a box around the largest object that it finds of any color or shape and show it on the Snap! stage.
 
 
 Exercises:
@@ -36,7 +40,15 @@ Exercises:
 * by increasing the number from 15
 * Use keys to increase the value of speed by 1 and decrease by 1
 
-2- ex
+2- Try experimenting with different colors and shapes and see what RoboSnap sees
+
+3- Instead of drawing a box around 1 object, have RoboSnap find and show you multiple objects
+
+4- Make your robot move by using colored objects instead of just the arrow keys
+
+* when RoboSnap sees green have it move forwards
+* when RoboSnap sees yellow have it move backwards
+* when RoboSnap sees red have it stop!
 
 
 
