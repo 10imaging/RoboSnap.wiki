@@ -24,6 +24,7 @@ If you are ready to find out more about the Camera and Robot blocks you can go d
 
 [Snap! Robot blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Snap!)
 
+### 3 Using RoboSnap with your Ev3
 ### 3.  Using RoboSnap with your Ev3
 
 The Ev3 will automatically launch the application to work with Snap!  It expects that the RoboSnap camera was plugged in when the Ev3 was powered on.  If you have unplugged and re-plugged in the RoboSnap camera you need to follow these directions before Snap! will work.
