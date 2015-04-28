@@ -24,7 +24,7 @@ We also set the speed variable so that we can use it throughout the rest of the 
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_6.png) The space key will stop both motors MA and MD.
 
-* The next section provides examples on how to use the RoboSnap camera.  Remember that RoboSnap should already be plugged into the USB slot before starting your robot. For Ev3 see [instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions#3--Using-Robosnap-with-your-Ev3) if you haven't plugged in your camera on startup 
+* The next section provides examples on how to use the RoboSnap camera.  Remember that RoboSnap should already be plugged into the USB slot before starting your robot. For Ev3 see [instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions#3.-Using-Robosnap-with-your-Ev3) if you haven't plugged in your camera on startup 
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_7.png) Pressing the "p" key will take a picture and view it on the Snap! stage.
 
