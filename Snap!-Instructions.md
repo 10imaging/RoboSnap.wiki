@@ -18,11 +18,7 @@ The following examples are described in further detail.  Basic is recommended fo
 * [Basic example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
 
 
-* For Snap! to communicate with your robot you will need to set the "robot" variable to either the name of the device (robo.local) or to the ip address that was set during the setup process.
-
-![robot local](https://github.com/10imaging/wiki_images/blob/master/snap_robot_local.png)
-
-![robot ipaddr](https://github.com/10imaging/wiki_images/blob/master/snap_robot_ip_address.png)
+If you are ready to find out more about the Camera and Robot blocks you can go directly to the Block reference.
 
 [Snap! Camera blocks](https://github.com/10Imaging/RoboSnap/wiki/Camera-Blocks-Snap!)
 
