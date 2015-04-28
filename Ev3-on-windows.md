@@ -5,13 +5,6 @@
 
 * [Install](https://github.com/10Imaging/wiki_images/blob/master/Ev3_sd_installation.JPG) the RoboSnap SD card provided.
 * With RoboSnap plugged into the USB slot turn on the Ev3 by pressing the center button.
-* From the top level menu select "Wireless and Networks"
-
-![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
-
-* On Ev3 make sure bluetooth device is powered and visible
-
-![Bluetooth visible](https://github.com/10imaging/wiki_images/blob/master/bluetooth-powered-my-computer.png)
 
 * On Windows PC click on "Bluetooth devices Icon on tray"
 
@@ -69,3 +62,15 @@
 
 ### 4. To Power off the Ev3
 Press the back button (button on top left) until you see the menu to power off.  To reboot the Ev3 press the center button and the back button at the same time.
+
+### 5. Troubleshooting
+If PC can not detect the Ev3, make sure bluetooth device is powered and visible 
+
+* From the top level menu select "Wireless and Networks"
+
+![Main menu](https://github.com/10imaging/wiki_images/blob/master/main-menu.png)
+
+* Go to the bluetooth menu and make sure both powered and visible are selected (box filled in - in below example the device is powered but not visible)
+
+![Bluetooth visible](https://github.com/10imaging/wiki_images/blob/master/bluetooth-powered-my-computer.png)
+
