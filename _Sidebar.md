@@ -17,4 +17,6 @@ Robot APIs
 * [Snap! Robot Blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Snap!)
 * [Scratch Robot Blocks](https://github.com/10Imaging/RoboSnap/wiki/Robot-Blocks-Scratch)
 
+Examples
+* [Basic Example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
 [Tips & Hints](https://github.com/10Imaging/RoboSnap/wiki/Tips-&-Hints)
