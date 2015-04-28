@@ -33,18 +33,18 @@ We also set the speed variable so that we can use it throughout the rest of the 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_9.png) Pressing the "s" key will take a picture and draw a box around the largest object that it finds of any color or shape and show it on the Snap! stage.
 
 
-###Exercises:
+####Exercises:
 
-####1. Try increasing the speed of the robot
+#####1. Try increasing the speed of the robot
 
-* by increasing the number from 15
+* by increasing the speed from 15 to 20
 * Use keys to increase the value of speed by 1 and decrease by 1
 
-####2. Try experimenting with different colors and shapes and see what RoboSnap sees
+#####2. Try experimenting with different colors and shapes and see what RoboSnap sees
 
-####3. Instead of drawing a box around 1 object, have RoboSnap find and show you multiple objects
+#####3. Instead of drawing a box around 1 object, have RoboSnap find and show you multiple objects
 
-####4. Make your robot move by using colored objects instead of just the arrow keys
+#####4. Make your robot move by using colored objects instead of just the arrow keys
 
 * when RoboSnap sees green have it move forwards
 * when RoboSnap sees yellow have it move backwards
