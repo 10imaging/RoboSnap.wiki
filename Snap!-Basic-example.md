@@ -3,7 +3,7 @@ This is what the Basic application should look like
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/Basic.png)
 
-* The first step is **EXTREMELY IMPORTANT**.  You must set the "robot" variable for the rest of the blocks to work.
+#####1. The first step is **EXTREMELY IMPORTANT**.  You must set the "robot" variable for the rest of the blocks to work.
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_1.png)
 
@@ -12,7 +12,7 @@ We set the robot variable to robo.local ![robot local](https://github.com/10imag
 
 We also set the speed variable so that we can use it throughout the rest of the program.
 
-* Next we set up the control of the motors.
+#####2. Next we set up the control of the motors.
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_2.png)  Up arrow moves motors MA and MD forward by setting to the speed value, which we set to 15 in the previous step.
 
@@ -24,7 +24,7 @@ We also set the speed variable so that we can use it throughout the rest of the 
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_6.png) The space key will stop both motors MA and MD.
 
-* The next section provides examples on how to use the RoboSnap camera.  Remember that RoboSnap should already be plugged into the USB slot before starting your robot. For Ev3 see [instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions#3--using-robosnap-with-your-ev3) if you haven't plugged in your camera on startup 
+#####3. The next section provides examples on how to use the RoboSnap camera.  Remember that RoboSnap should already be plugged into the USB slot before starting your robot. For Ev3 see [instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions#3--using-robosnap-with-your-ev3) if you haven't plugged in your camera on startup 
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_7.png) Pressing the "p" key will take a picture and view it on the Snap! stage.
 
@@ -33,18 +33,18 @@ We also set the speed variable so that we can use it throughout the rest of the 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/basic_9.png) Pressing the "s" key will take a picture and draw a box around the largest object that it finds of any color or shape and show it on the Snap! stage.
 
 
-Exercises:
+###Exercises:
 
-1- Try increasing the speed of the robot
+####1. Try increasing the speed of the robot
 
 * by increasing the number from 15
 * Use keys to increase the value of speed by 1 and decrease by 1
 
-2- Try experimenting with different colors and shapes and see what RoboSnap sees
+####2. Try experimenting with different colors and shapes and see what RoboSnap sees
 
-3- Instead of drawing a box around 1 object, have RoboSnap find and show you multiple objects
+####3. Instead of drawing a box around 1 object, have RoboSnap find and show you multiple objects
 
-4- Make your robot move by using colored objects instead of just the arrow keys
+####4. Make your robot move by using colored objects instead of just the arrow keys
 
 * when RoboSnap sees green have it move forwards
 * when RoboSnap sees yellow have it move backwards
