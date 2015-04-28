@@ -1,4 +1,5 @@
-At this point you should have loaded the Basic example from the Import menu.  If not, go to the [Snap! Instructions](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Instructions).  The Basic application allows you to manually control the robot with the arrow keys.  You can also take a picture with the "p" key, detect an object with the "o" key, and take a picture of a colored shape with the "s" key.    Note that you should connect the right wheel to MA and the left wheel to MD.
+Load the Basic application manually through the import menu or just click [here](http://snap.berkeley.edu/snapsource/snap.html#cloud:Username=robosnap&ProjectName=basic).
+The Basic application allows you to manually control the robot with the arrow keys.  You can also take a picture with the "p" key, detect an object with the "o" key, and take a picture of a colored shape with the "s" key.    Note that you should connect the right wheel to MA and the left wheel to MD.
 This is what the Basic application should look like
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/Basic.png)
