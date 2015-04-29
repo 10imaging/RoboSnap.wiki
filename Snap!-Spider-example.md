@@ -1,4 +1,4 @@
-The Spider application is an example of the robot chasing an object (in this case an orange hex bug spider) autonomously. Here's the [video](https://www.youtube.com/watch?v=fTZFlQ9uTUc).
+The Spider application is an example of the robot chasing an object (in this case an orange hex bug spider) autonomously. Here's the [video](http://youtu.be/EJ5XRbW2JBM).
 
 The application expects the right wheel to be connected to MA and the left wheel to MD and of course RoboSnap should be plugged into the USB slot.
 
