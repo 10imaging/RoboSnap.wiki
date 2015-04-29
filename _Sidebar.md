@@ -20,4 +20,6 @@ Robot APIs
 Examples
 * [Basic Example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
 
+[Troubleshooting](https://github.com/10Imaging/RoboSnap/wiki/Troubleshooting)
+
 [Tips & Hints](https://github.com/10Imaging/RoboSnap/wiki/Tips-&-Hints)
