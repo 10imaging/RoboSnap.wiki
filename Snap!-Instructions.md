@@ -16,6 +16,7 @@ This will copy the RoboSnap-master.zip file to your computer.  Click on this fil
 The following examples are described in further detail.  Basic is recommended for your first time.
 
 * [Basic example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Basic-example)
+* [Spider example](https://github.com/10Imaging/RoboSnap/wiki/Snap!-Spider-example)
 
 
 If you are ready to find out more about the Camera and Robot blocks you can go directly to the Block reference.
