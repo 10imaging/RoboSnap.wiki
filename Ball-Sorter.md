@@ -55,9 +55,11 @@ Here's the entire block - yes there is a lot to it, but we'll break it down.
 
 ######3.3  Get ball - Main loop to look for the ball
 
-We will look for the ball until we are close enough to grab it.  The value of 10 was determined by experimentation.  Note that if you have other objects in the area this could detect those objects instead of the ball.  In this case we are assuming only the balls and containers are in the arena.
+* We will look for the ball until we are close enough to grab it.  The value of 10 was determined by experimentation.  Note that if you have other objects in the area this could detect those objects instead of the ball.  In this case we are assuming only the balls and containers are in the arena.
 
 ![get_ball](https://github.com/10imaging/wiki_images/blob/master/get_ball_4.png)
+
+* try looking 
 
 ####Exercises:
 
