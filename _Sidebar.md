@@ -1,6 +1,6 @@
 [RoboSnap Website](http://www.robosnap.net/)
 
-[Wiki Home](https://github.com/10Imaging/RoboSnap/wiki/RoboSnap-Wiki)
+[Wiki Home](https://github.com/10Imaging/RoboSnap/wiki)
 
 Getting Started
 * [Ev3 on Mac](https://github.com/10Imaging/RoboSnap/wiki/Ev3-on-Mac)
