@@ -1,5 +1,7 @@
 ### What is the RoboSnap camera?
-The [RoboSnap](http://www.robosnap.net/) camera is a USB camera that works with lego robotics (currently LEGO® MINDSTORMS® EV3 and RaspberryPi + BrickPi).  It was designed to be simple enough to be used by school aged children (8 and up) to provide vision for their robots!   
+The [RoboSnap](http://www.robosnap.net/) camera is a USB camera that works with lego robotics (currently [LEGO® MINDSTORMS® EV3](http://www.lego.com/en-us/mindstorms/products/31313-mindstorms-ev3) and the [Raspberry Pi](http://www.raspberrypi.org/)  + [BrickPi](http://www.dexterindustries.com/BrickPi/)).  It was designed to be simple enough to be used by school aged children (8 and up) to provide vision for their robots!   
+
+For more information see the [RoboSnap website](http://www.robosnap.net/).
 
 RoboSnap can:
 * Detect objects of a specified color and/or shape and provide the location and size of the object.  This is great for following an object or sorting objects of different sizes and colors.  Supports Circles, Triangles, Rectangles, Pentagons, Hexagons, Heptagons and Octagons. 
