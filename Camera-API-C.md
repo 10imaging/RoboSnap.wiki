@@ -30,7 +30,7 @@ int rs_getFirmwareVersion(int major, int minor, int build);
 Get all objects up to max_objects of a specified color or RS_ANY for any color.  Result is an array of object data in unsorted order.  See struct [rs_Object](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_object).  Return value is the number of objects returned.
 
 ```C
-int rs_getShapes(int max_objects, int colors, struct rs_Object *objects_out);
+int rs_getObjects(int max_objects, int color, struct rs_Object *objects_out);
 ```
 
 ####rs_getNLargeObjects()
@@ -38,7 +38,7 @@ int rs_getShapes(int max_objects, int colors, struct rs_Object *objects_out);
 Get the largest N objects for a given [color_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#color-type-defines) and [shape_type](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#shape-type-defines).  RS_ANY can be used for color_type or shape_type if any color or shape can be used.  Result is an array of shape_data, with largest shapes first.  See struct [rs_Object](https://github.com/10imaging/RoboSnap/wiki/Camera-API-C#rs_object).  Return value is the number of shapes returned.
 
 ```C
-int rs_getNLargeShapes(int N, int color_type, int shape_type, struct rs_Object *objects_out);
+int rs_getNLargeObjects(int N, int color_type, int shape_type, struct rs_Object *objects_out);
 ```
 
 ## Capture image commands
