@@ -25,14 +25,8 @@ Load the Spider application manually through the import menu or just click [here
 Get any orange object (spider)
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_4.png)
 
-Check if spider is too close (the y value of the object is less than -40).  If it is then stop the robot and beep once.  Save the last_x value.  If we aren't already stopped then back up and set the stop_count to 1.  We back up because we are too close to the spider to see it.
 
-![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_5.png)
-
-In the case where we aren't too close, check if we can see the spider (w > 0).  If so then we can calculate the left and right speed based on how far to the left or right the spider is and move the robot.  We save the last_x value and we aren't stopped.
-
-![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_6.png)
-
+![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_10.png)
 In this case we don't see the spider.  Check if we are stopped for less than 2 counts, if so then back up and increase stop_count (we only want to back up twice)
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_7.png)
@@ -40,6 +34,14 @@ In this case we don't see the spider.  Check if we are stopped for less than 2 c
 We don't see the spider and either we aren't stopped or we stopped and backed up and still couldn't see the spider.  Reset the stop_count, stop the motors and beep twice to say we are lost.  We will search for the spider by turning in the direction we last saw the spider using the last_x variable.
 
 ![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_8.png)
+
+Check if spider is too close (the y value of the object is less than -40).  If it is then stop the robot and beep once.  Save the last_x value.  If we aren't already stopped then back up and set the stop_count to 1.  We back up because we are too close to the spider to see it.
+
+![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_5.png)
+
+In this case we can see the spider (w is not equal to 0) and we aren't too close. Calculate the left and right speed based on how far to the left or right the spider is and move the robot.  We save the last_x value and we aren't stopped.
+
+![Basic](https://github.com/10imaging/wiki_images/blob/master/spider_6.png)
 
 #####3.  Use the space bar to stop the robot
 
