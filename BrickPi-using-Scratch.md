@@ -1,6 +1,10 @@
 ### 0. Assemble and bring up your BrickPi with your RaspberryPi (if this hasn't been done already)
 Follow the [directions](http://www.dexterindustries.com/BrickPi/getting-started) from BrickPi  to assemble your case.  Use the SD card provided with RoboSnap or if you are an advanced user you can follow the [directions](http://www.dexterindustries.com/BrickPi/getting-started/pi-prep/) provided with the BrickPi.  Complete all steps up to the step to "Programming Your Robot".  Note that for Scratch you need to run VNC.
 
+Power:  Raspberry Pi can be connected via USB for power while programming or with 8xAA batteries for robot use
+
+Connectivity:  Need a Wifi dongle plugged into the RaspberryPi.  This is for ssh use for programming and later to control your robot.  To setup Wifi for the first time connect Raspberry Pi to monitor (via HDMI) and connect a USB keyboard and mouse (probably need a USB hub with this many USB devices).  Do the WifiConfig from the Raspberry Pi.
+
 ### 1. Start Scratch
 You should now have your BrickPi running with VNC On your host computer desktop.  You should see the Raspberry Pi desktop with an icon called "RoboSnap_Scratch_BrickPi_Start".  Click on this icon.
 
